@@ -1,0 +1,5 @@
+Lowest read error rate:9.179425915043438e-05
+Highest read error rate:0.1887909266829389
+Median read error rate:0.014360654872000493
+Mean read error rate:0.018797335274446457
+

@@ -1,0 +1,7 @@
+﻿barcode,alias,type,ref
+barcode12,BelugacDNAPCNAEx1Ex6,test_sample,Beluga_parent_wflanks Beluga_chr5_copy Beluga_chr8_copy
+barcode07,BowheadcDNAPCNAEx1Ex6,test_sample,Bowhead_parent Bowhead_RG1
+barcode08,BowheadcDNARetrogenePCNA,test_sample,Bowhead_parent Bowhead_RG1
+barcode09,DolFb1I-SV40TPCNAEx1Ex6,test_sample,Dolphin_parent_wflanks Dolphin_chr5_copy Dolphin_chr7_copy
+barcode10,DolFb1I-SV40TcDNARet1,test_sample,Dolphin_parent_wflanks Dolphin_chr5_copy Dolphin_chr7_copy
+barcode11,DolFb1I-SV40TcDNARet2,test_sample,Dolphin_parent_wflanks Dolphin_chr5_copy Dolphin_chr7_copy
