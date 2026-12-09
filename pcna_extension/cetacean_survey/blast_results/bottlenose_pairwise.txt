@@ -1,0 +1,291 @@
+BLASTN 2.17.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+
+Database: genomes/bottlenose.fna
+           361 sequences; 2,378,505,825 total letters
+
+
+
+Query= BottlenosDolphin_parent
+
+Length=786
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+NC_047038.1 Tursiops truncatus isolate mTurTru1 chromosome 5, mTu...  1361    0.0   
+NC_047040.1 Tursiops truncatus isolate mTurTru1 chromosome 7, mTu...  1189    0.0   
+NC_047048.1 Tursiops truncatus isolate mTurTru1 chromosome 15, mT...  399     8e-109
+
+
+>NC_047038.1 Tursiops truncatus isolate mTurTru1 chromosome 5, mTurTru1.mat.Y, 
+whole genome shotgun sequence
+Length=137487549
+
+ Score = 1361 bits (1508),  Expect = 0.0
+ Identities = 774/786 (98%), Gaps = 1/786 (0%)
+ Strand=Plus/Minus
+
+Query  1         ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAG  60
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95023002  ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAG  95022943
+
+Query  61        GACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATG  120
+                 |||||||| ||||||||||||||||||||||||||||| |||||||||||||||||||||
+Sbjct  95022942  GACCTCATGAACGAGGCCTGCTGGGACATCAGCTCGAGTGGCGTGAACCTGCAGAGCATG  95022883
+
+Query  121       GACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTAC  180
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022882  GACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTAC  95022823
+
+Query  181       CGCTGCGACCGCAACTTGGCCATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAA  240
+                 ||||||||  ||||||||||||||||| ||||||||||||||||||||||||||||||||
+Sbjct  95022822  CGCTGCGATGGCAACTTGGCCATGGGCATGAACCTCACCAGCATGTCCAAAATACTGAAA  95022763
+
+Query  241       TGTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAAGATAATGCGGACACCTTGGCA  300
+                 ||||||||||||||||||||||||||| ||||||||||||||||||||||||||||||||
+Sbjct  95022762  TGTGCTGGCAATGAAGACATCATTACAGTAAGGGCTGAAGATAATGCGGACACCTTGGCA  95022703
+
+Query  301       CTTGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGAT  360
+                 ||||||||||||| ||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022702  CTTGTATTTGAAGTTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGAT  95022643
+
+Query  361       TTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACAGCTGTGTAGTAAAGATGCCT  420
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022642  TTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACAGCTGTGTAGTAAAGATGCCT  95022583
+
+Query  421       TCTGGTGAATTTGCACGTATATGCCGAGATCTCAGTCATATTGGAGATGCTGTTGTAATT  480
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022582  TCTGGTGAATTTGCACGTATATGCCGAGATCTCAGTCATATTGGAGATGCTGTTGTAATT  95022523
+
+Query  481       TCCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATT  540
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022522  TCCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATT  95022463
+
+Query  541       AAGTTGTCACAAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGACATGAAT  600
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022462  AAGTTGTCACAAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGACATGAAT  95022403
+
+Query  601       GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCA  660
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  95022402  GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCA  95022343
+
+Query  661       CTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCCCTTGTCGTAGAGTATAAA  720
+                 ||||||||||||||||||||||||||||||||||||||||||||||| ||||||||||||
+Sbjct  95022342  CTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCCCTTGTTGTAGAGTATAAA  95022283
+
+Query  721       ATTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATCGAGGATGAAGAAGGA  780
+                 |||||||||||| ||||||||||||| ||||||||||||||||| ||||||||||||| |
+Sbjct  95022282  ATTGCTGATATGAGACATTTAAAGTA-TATTTGGCTCCCAAGATAGAGGATGAAGAAGAA  95022224
+
+Query  781       TCTTAG  786
+                 ||||||
+Sbjct  95022223  TCTTAG  95022218
+
+
+>NC_047040.1 Tursiops truncatus isolate mTurTru1 chromosome 7, mTurTru1.mat.Y, 
+whole genome shotgun sequence
+Length=114015307
+
+ Score = 1189 bits (1318),  Expect = 0.0
+ Identities = 734/785 (94%), Gaps = 8/785 (1%)
+ Strand=Plus/Plus
+
+Query  2        TGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAGG  61
+                |||||||||||||||||||||||||||||||||||||||||||||||||||| |||||||
+Sbjct  1533062  TGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCACTTAAGG  1533121
+
+Query  62       ACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATGG  121
+                |||||||||  ||||||| |||||||||||||||||| ||||||||||||||||||||||
+Sbjct  1533122  ACCTCATCAGTGAGGCCTTCTGGGACATCAGCTCGAGTGGCGTGAACCTGCAGAGCATGG  1533181
+
+Query  122      ACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTACC  181
+                |||| ||||||||| | |||  |||||||||||||||||| |||| ||||| || |||||
+Sbjct  1533182  ACTCTTCCCATGTCCCCTTGAGGCAGCTCACCCTGCGCTCTGAGGACTTCGGCAGGTACC  1533241
+
+Query  182      GCTGCGACCGCAACTTGGCCATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAAT  241
+                |||||||||||||||||||||||||||||||||||||||||| ||||        |||||
+Sbjct  1533242  GCTGCGACCGCAACTTGGCCATGGGCGTGAACCTCACCAGCACGTCC--------GAAAT  1533293
+
+Query  242      GTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAAGATAATGCGGACACCTTGGCAC  301
+                |||| ||||||||||||||||| |||||||||||||||||| | |||||| ||||||| |
+Sbjct  1533294  GTGCCGGCAATGAAGACATCATCACACTAAGGGCTGAAGATGACGCGGACGCCTTGGCCC  1533353
+
+Query  302      TTGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGATT  361
+                | ||||||||||||||||||||||||||||||||||| |||| |||||||||||||||||
+Sbjct  1533354  TAGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGATTATGGAATGAAGTTAATGGATT  1533413
+
+Query  362      TAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACAGCTGTGTAGTAAAGATGCCTT  421
+                |||| || ||||| |||||||||||||||||||||| |||||| |||||||| |||||||
+Sbjct  1533414  TAGACGTCGAACAGCTTGGAATTCCAGAACAAGAGTGCAGCTGGGTAGTAAAAATGCCTT  1533473
+
+Query  422      CTGGTGAATTTGCACGTATATGCCGAGATCTCAGTCATATTGGAGATGCTGTTGTAATTT  481
+                |||||||||||||||||| |||||||||||||||||||||||||| ||||||||||||||
+Sbjct  1533474  CTGGTGAATTTGCACGTAGATGCCGAGATCTCAGTCATATTGGAGGTGCTGTTGTAATTT  1533533
+
+Query  482      CCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTA  541
+                ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  1533534  CCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTA  1533593
+
+Query  542      AGTTGTCACAAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGACATGAATG  601
+                |||||||||||||||| |||||||||||||||||||| |||||||||||||| |||||||
+Sbjct  1533594  AGTTGTCACAAACGAGGAATGTTGATAAAGAAGAGGAAGCTGTTACCATAGAGATGAATG  1533653
+
+Query  602      AACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCAC  661
+                ||||||||| |||||||||||| |||||||||||||||||||||||||||||||||||||
+Sbjct  1533654  AACCAGTTCGGCTAACTTTTGCCCTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCAC  1533713
+
+Query  662      TCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCCCTTGTCGTAGAGTATAAAA  721
+                ||||||||||||||||||||||||||||||||||||||||||| |||| |||||||||||
+Sbjct  1533714  TCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCCCTCGTCGCAGAGTATAAAA  1533773
+
+Query  722      TTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATCGAGGATGAAGAAGGAT  781
+                |||||| ||||||||| |||||||||||||||||||||||||  ||||||||||||||||
+Sbjct  1533774  TTGCTGCTATGGGACACTTAAAGTACTATTTGGCTCCCAAGACTGAGGATGAAGAAGGAT  1533833
+
+Query  782      CTTAG  786
+                |||||
+Sbjct  1533834  CTTAG  1533838
+
+
+ Score = 104 bits (115),  Expect = 8e-20
+ Identities = 96/119 (81%), Gaps = 2/119 (2%)
+ Strand=Plus/Plus
+
+Query  96        GAGCGGCGTGAACCTGCAGAGCATGGACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCT  155
+                 ||| || |||||||||||||||||| |||| ||||||||||| |||||||||| ||||||
+Sbjct  27455000  GAGTGGTGTGAACCTGCAGAGCATGAACTC-TCCCATGTCTCCTTGGTGCAGCCCACCCT  27455058
+
+Query  156       GCGCTCCGAGGGCTTCGACACGTACCGCTGCGACCGCAACTTGGCCATGGGCGTGAACC  214
+                 || ||||    ||||| |||| ||  | || ||  ||||| ||||  ||||| ||||||
+Sbjct  27455059  GCACTCCACCAGCTTC-ACACTTATGGTTGTGATTGCAACCTGGCTGTGGGCATGAACC  27455116
+
+
+>NC_047048.1 Tursiops truncatus isolate mTurTru1 chromosome 15, mTurTru1.mat.Y, 
+whole genome shotgun sequence
+Length=86293990
+
+ Score = 399 bits (442),  Expect = 8e-109
+ Identities = 221/221 (100%), Gaps = 0/221 (0%)
+ Strand=Plus/Plus
+
+Query  1         ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAG  60
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55093111  ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAG  55093170
+
+Query  61        GACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATG  120
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55093171  GACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATG  55093230
+
+Query  121       GACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTAC  180
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55093231  GACTCGTCCCATGTCTCTTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTAC  55093290
+
+Query  181       CGCTGCGACCGCAACTTGGCCATGGGCGTGAACCTCACCAG  221
+                 |||||||||||||||||||||||||||||||||||||||||
+Sbjct  55093291  CGCTGCGACCGCAACTTGGCCATGGGCGTGAACCTCACCAG  55093331
+
+
+ Score = 356 bits (394),  Expect = 8e-96
+ Identities = 197/197 (100%), Gaps = 0/197 (0%)
+ Strand=Plus/Plus
+
+Query  388       GAACAAGAGTACAGCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGA  447
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55095868  GAACAAGAGTACAGCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGA  55095927
+
+Query  448       GATCTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGTGAAATTT  507
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55095928  GATCTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGTGAAATTT  55095987
+
+Query  508       TCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCACAAACGAGTAATGTTGAT  567
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55095988  TCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCACAAACGAGTAATGTTGAT  55096047
+
+Query  568       AAAGAAGAGGAGGCTGT  584
+                 |||||||||||||||||
+Sbjct  55096048  AAAGAAGAGGAGGCTGT  55096064
+
+
+ Score = 228 bits (252),  Expect = 3e-57
+ Identities = 140/147 (95%), Gaps = 3/147 (2%)
+ Strand=Plus/Plus
+
+Query  583       GTTACCATAGACATGAATGAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTC  642
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55097409  GTTACCATAGACATGAATGAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTC  55097468
+
+Query  643       TTTACAAAAGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCC  702
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55097469  TTTACAAAAGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTACCC  55097528
+
+Query  703       CTTGTCGT-AGAGTATAAAATTGCTGA  728
+                 ||||  || |||  ||||| ||| |||
+Sbjct  55097529  CTTG--GTAAGATAATAAACTTGTTGA  55097553
+
+
+ Score = 181 bits (200),  Expect = 4e-43
+ Identities = 100/100 (100%), Gaps = 0/100 (0%)
+ Strand=Plus/Plus
+
+Query  220       AGCATGTCCAAAATACTGAAATGTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAA  279
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55094179  AGCATGTCCAAAATACTGAAATGTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAA  55094238
+
+Query  280       GATAATGCGGACACCTTGGCACTTGTATTTGAAGCTCCAA  319
+                 ||||||||||||||||||||||||||||||||||||||||
+Sbjct  55094239  GATAATGCGGACACCTTGGCACTTGTATTTGAAGCTCCAA  55094278
+
+
+ Score = 147 bits (162),  Expect = 8e-33
+ Identities = 81/81 (100%), Gaps = 0/81 (0%)
+ Strand=Plus/Plus
+
+Query  706       GTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATC  765
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55097619  GTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATC  55097678
+
+Query  766       GAGGATGAAGAAGGATCTTAG  786
+                 |||||||||||||||||||||
+Sbjct  55097679  GAGGATGAAGAAGGATCTTAG  55097699
+
+
+ Score = 125 bits (138),  Expect = 3e-26
+ Identities = 69/69 (100%), Gaps = 0/69 (0%)
+ Strand=Plus/Plus
+
+Query  320       ATCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGATTTAGATGTTGAACAACTTG  379
+                 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Sbjct  55094444  ATCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGATTTAGATGTTGAACAACTTG  55094503
+
+Query  380       GAATTCCAG  388
+                 |||||||||
+Sbjct  55094504  GAATTCCAG  55094512
+
+
+
+Lambda      K        H
+   0.634    0.408    0.912 
+
+Gapped
+Lambda      K        H
+   0.625    0.410    0.780 
+
+Effective search space used: 1793384681842
+
+
+  Database: genomes/bottlenose.fna
+    Posted date:  Dec 4, 2026  5:51 PM
+  Number of letters in database: 2,378,505,825
+  Number of sequences in database:  361
+
+
+
+Matrix: blastn matrix 2 -3
+Gap Penalties: Existence: 5, Extension: 2

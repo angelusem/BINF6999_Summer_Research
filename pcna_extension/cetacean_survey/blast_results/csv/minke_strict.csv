@@ -1,0 +1,2 @@
+qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+MinkeWhale_parent,ref|NC_080071.1|,98.346,786,13,0,1,786,93530147,93529362,0.0,1360,786,100,minus,786,100.000000

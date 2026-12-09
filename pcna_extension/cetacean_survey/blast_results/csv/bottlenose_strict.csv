@@ -1,0 +1,2 @@
+qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+BottlenosDolphin_parent,ref|NC_047038.1|,98.473,786,11,1,1,786,95023002,95022218,0.0,1361,786,100,minus,785,100.000000

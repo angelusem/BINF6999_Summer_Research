@@ -1,0 +1,94 @@
+Dec-07 17:08:45.271 [main] DEBUG nextflow.cli.Launcher - $> nextflow run epi2me-labs/wf-amplicon -profile standard --fastq candidate_consensus/fastq/ --out_dir candidate_consensus/consensus/ --min_n_reads 10 --minimum_mean_depth 10 --threads 4
+Dec-07 17:08:45.514 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.6
+Dec-07 17:08:45.607 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/angelusm/.nextflow/plugins; core-plugins: nf-amazon@3.9.2,nf-azure@1.22.6,nf-cloudcache@0.6.0,nf-codecommit@0.5.3,nf-console@1.3.0,nf-google@1.27.3,nf-k8s@1.5.4,nf-seqera@0.21.1,nf-tower@1.28.2,nf-wave@1.21.0
+Dec-07 17:08:45.684 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-07 17:08:45.688 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-07 17:08:45.697 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Dec-07 17:08:45.751 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-07 17:08:46.189 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Dec-07 17:08:46.205 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-07 17:08:46.247 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /home/angelusm/.nextflow/scm
+Dec-07 17:08:46.301 [main] DEBUG nextflow.scm.AssetManager - Selecting multi-revision strategy
+Dec-07 17:08:46.734 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-07 17:08:48.012 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/bare/config; branch: null; remote: origin; url: https://github.com/epi2me-labs/wf-amplicon.git
+Dec-07 17:08:48.135 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Dec-07 17:08:48.163 [main] DEBUG nextflow.scm.AssetManager - Git config: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/bare/config; branch: null; remote: origin; url: https://github.com/epi2me-labs/wf-amplicon.git
+Dec-07 17:08:49.048 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/clones/bee2c9998e8a02cd276d54eb647a183809f065bc/nextflow.config
+Dec-07 17:08:49.055 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/clones/bee2c9998e8a02cd276d54eb647a183809f065bc/nextflow.config
+Dec-07 17:08:49.061 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-07 17:08:49.086 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Dec-07 17:08:49.335 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-07 17:08:49.336 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-07 17:08:49.350 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/angelusm/.nextflow/secrets/store.json
+Dec-07 17:08:49.357 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@56b8aaf1] - activable => nextflow.secret.LocalSecretsProvider@56b8aaf1
+Dec-07 17:08:49.360 [main] DEBUG nextflow.cli.CmdRun - Launching `https://github.com/epi2me-labs/wf-amplicon` [suspicious_ochoa] - revision: bee2c9998e [master]
+Dec-07 17:08:49.453 [main] WARN  nextflow.config.ConfigValidator - Unrecognized config option 'epi2melabs.tags'
+Dec-07 17:08:49.612 [main] DEBUG nextflow.Session - Session UUID: 8ec956e7-5efa-428f-b988-5e11158fb66d
+Dec-07 17:08:49.613 [main] DEBUG nextflow.Session - Run name: suspicious_ochoa
+Dec-07 17:08:49.615 [main] DEBUG nextflow.Session - Executor pool size: 6
+Dec-07 17:08:49.641 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-07 17:08:49.659 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=18; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Dec-07 17:08:49.727 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.6 build 12646
+  Created: 09-07-2026 18:49 UTC (14:49 EDT)
+  System: Linux 6.6.87.2-microsoft-standard-WSL2
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 25.0.1-internal-adhoc.conda.src
+  Encoding: UTF-8 (UTF-8)
+  Process: 6157@bean [127.0.1.1]
+  CPUs: 6 - Mem: 14.6 GB (11.4 GB) - Swap: 4 GB (4 GB)
+Dec-07 17:08:49.779 [main] DEBUG nextflow.Session - Work-dir: /home/angelusm/binf6999_summer_research/pcna_extension/cetacean_survey/read_validation/bottlenose/work [ext2/ext3]
+Dec-07 17:08:49.913 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-07 17:08:49.940 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Dec-07 17:08:49.945 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Dec-07 17:08:50.092 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-07 17:08:50.150 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 7; maxThreads: 1000
+Dec-07 17:08:50.402 [main] DEBUG nextflow.Session - Session start
+Dec-07 17:08:50.422 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: candidate_consensus/consensus/execution/trace.txt
+Dec-07 17:08:50.428 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Dec-07 17:08:50.439 [main] DEBUG nextflow.Session - Using default localLib path: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/clones/bee2c9998e8a02cd276d54eb647a183809f065bc/lib
+Dec-07 17:08:51.405 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+Dec-07 17:08:51.450 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Dec-07 17:08:51.631 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Dec-07 17:08:53.158 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Dec-07 17:08:53.311 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Dec-07 17:08:53.351 [main] ERROR nextflow.cli.Launcher - Script compilation failed
+nextflow.exception.ScriptCompilationException: Script compilation failed
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse0(ScriptLoaderV2.groovy:129)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse(ScriptLoaderV2.groovy:81)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse(ScriptLoaderV2.groovy)
+	at nextflow.script.ScriptRunner.parseScript(ScriptRunner.groovy:215)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:126)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:442)
+	at nextflow.cli.Launcher.run(Launcher.groovy:526)
+	at nextflow.cli.Launcher.main(Launcher.groovy:686)
+Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
+Main: 282: Unexpected input: '*' @ line 282, column 13.
+               *file(stats_dir.resolve("*.hist")),
+               ^
+
+1 error
+
+	at org.codehaus.groovy.control.ErrorCollector.failIfErrors(ErrorCollector.java:292)
+	at org.codehaus.groovy.control.ErrorCollector.addFatalError(ErrorCollector.java:148)
+	at nextflow.script.parser.ScriptAstBuilder.collectSyntaxError(ScriptAstBuilder.java:2195)
+	at nextflow.script.parser.ScriptAstBuilder$1.syntaxError(ScriptAstBuilder.java:2221)
+	at org.antlr.v4.runtime.ProxyErrorListener.syntaxError(ProxyErrorListener.java:44)
+	at org.antlr.v4.runtime.Parser.notifyErrorListeners(Parser.java:543)
+	at nextflow.script.parser.DescriptiveErrorStrategy.notifyErrorListeners(DescriptiveErrorStrategy.java:121)
+	at nextflow.script.parser.DescriptiveErrorStrategy.reportNoViableAlternative(DescriptiveErrorStrategy.java:94)
+	at nextflow.script.parser.DescriptiveErrorStrategy.recover(DescriptiveErrorStrategy.java:51)
+	at nextflow.script.parser.ScriptParser.scriptDeclarationOrStatement(ScriptParser.java:361)
+	at nextflow.script.parser.ScriptParser.compilationUnit(ScriptParser.java:285)
+	at nextflow.script.parser.ScriptAstBuilder.buildCST(ScriptAstBuilder.java:188)
+	at nextflow.script.parser.ScriptAstBuilder.buildCST(ScriptAstBuilder.java:173)
+	at nextflow.script.parser.ScriptAstBuilder.buildAST(ScriptAstBuilder.java:202)
+	at nextflow.script.parser.ScriptParserPlugin.buildAST(ScriptParserPlugin.java:51)
+	at org.codehaus.groovy.control.SourceUnit.buildAST(SourceUnit.java:256)
+	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
+	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at org.codehaus.groovy.control.CompilationUnit.compile(CompilationUnit.java:631)
+	at nextflow.script.parser.v2.ScriptCompiler.compile0(ScriptCompiler.java:146)
+	at nextflow.script.parser.v2.ScriptCompiler.compile(ScriptCompiler.java:112)
+	at nextflow.script.parser.v2.ScriptLoaderV2.parse0(ScriptLoaderV2.groovy:114)
+	... 7 common frames omitted

@@ -1,0 +1,58 @@
+########################################
+# Program: needle
+# Rundate: Mon  7 Dec 2026 11:29:54
+# Commandline: needle
+#    -asequence validation/bowhead_parent/original_CDS_translated.fasta
+#    -bsequence validation/bowhead_parent/annotated_CDS_translated.fasta
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile validation/bowhead_parent/parent_protein_global_alignment.txt
+# Align_format: srspair
+# Report_file: validation/bowhead_parent/parent_protein_global_alignment.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Bowhead_parent
+# 2: bmy_16007T0
+# Matrix: EBLOSUM62
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 262
+# Identity:     249/262 (95.0%)
+# Similarity:   250/262 (95.4%)
+# Gaps:          12/262 ( 4.6%)
+# Score: 1243.5
+# 
+#
+#=======================================
+
+Bowhead_paren      1 MFEARLVQGSILKKVLEALKDLINEACWDISSSGVNLQSMDSSHVSLVQL     50
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0        1 MFEARLVQGSILKKVLEALKDLINEACWDISSSGVNLQSMDSSHVSLVQL     50
+
+Bowhead_paren     51 TLRSEGFDTYRCDRNLAMGVNLTSMSKILKCAGNEDIITLRAEDNADTLA    100
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0       51 TLRSEGFDTYRCDRNLAMGVNLTSMSKILKCAGNEDIITLRAEDNADTLA    100
+
+Bowhead_paren    101 LVFEAPNQEKVSDYEMKLMDLDVEQLGIPEQEYSCVVKMPSGEFARICRD    150
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      101 LVFEAPNQEKVSDYEMKLMDLDVEQLGIPEQEYSCVVKMPSGEFARICRD    150
+
+Bowhead_paren    151 LSHIGDAVVISCAKDGVKFSASGELGNGNIKLSQTSNVDKEEEAVTIEMN    200
+                     |||||||||||||||||||||||||||||||||||            :||
+bmy_16007T0      151 LSHIGDAVVISCAKDGVKFSASGELGNGNIKLSQT------------KMN    188
+
+Bowhead_paren    201 EPVQLTFALRYLNFFTKATPLSPTVTLSMSADVPLVVEYKIADMGHLKYY    250
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      189 EPVQLTFALRYLNFFTKATPLSPTVTLSMSADVPLVVEYKIADMGHLKYY    238
+
+Bowhead_paren    251 LAPKIEDEEGS*    262
+                     ||||||||||| 
+bmy_16007T0      239 LAPKIEDEEGS*    250
+
+
+#---------------------------------------
+#---------------------------------------

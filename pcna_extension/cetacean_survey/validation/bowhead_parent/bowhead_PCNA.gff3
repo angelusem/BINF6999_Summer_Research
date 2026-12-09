@@ -1,0 +1,16 @@
+scaffold_1237	maker	gene	106274	112045	.	+	.	ID=bmy_16007;Name=bmy_16007;Alias=maker-scaffold_1237-snap-gene-0.44;
+scaffold_1237	maker	mRNA	106274	112045	.	+	.	ID=bmy_16007T0;Parent=bmy_16007;Name=bmy_16007T0;Alias=maker-scaffold_1237-snap-gene-0.44-mRNA-1;_AED=0.06;_QI=211|0.8|0.66|1|0.8|0.83|6|1202|249;_eAED=0.06;
+scaffold_1237	maker	exon	106274	106705	.	+	.	ID=bmy_16007T0:exon:3404;Parent=bmy_16007T0;
+scaffold_1237	maker	exon	107570	107667	.	+	.	ID=bmy_16007T0:exon:3405;Parent=bmy_16007T0;
+scaffold_1237	maker	exon	107830	107897	.	+	.	ID=bmy_16007T0:exon:3406;Parent=bmy_16007T0;
+scaffold_1237	maker	exon	109013	109181	.	+	.	ID=bmy_16007T0:exon:3407;Parent=bmy_16007T0;
+scaffold_1237	maker	exon	110563	110676	.	+	.	ID=bmy_16007T0:exon:3408;Parent=bmy_16007T0;
+scaffold_1237	maker	exon	110764	112045	.	+	.	ID=bmy_16007T0:exon:3409;Parent=bmy_16007T0;
+scaffold_1237	maker	five_prime_UTR	106274	106484	.	+	.	ID=bmy_16007T0:five_prime_utr;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	106485	106705	.	+	0	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	107570	107667	.	+	1	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	107830	107897	.	+	2	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	109013	109181	.	+	0	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	110563	110676	.	+	2	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	CDS	110764	110843	.	+	2	ID=bmy_16007T0:cds;Parent=bmy_16007T0;
+scaffold_1237	maker	three_prime_UTR	110844	112045	.	+	.	ID=bmy_16007T0:three_prime_utr;Parent=bmy_16007T0;

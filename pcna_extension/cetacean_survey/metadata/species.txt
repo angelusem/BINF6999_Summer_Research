@@ -1,0 +1,12 @@
+bowhead|Balaena mysticetus
+blue|Balaenoptera musculus
+NArwhale|Eubalaena glacialis
+humpback|Megaptera novaeangliae
+grey|Eschrichtius robustus
+minke|Balaenoptera acutorostrata
+beluga|Delphinapterus leucas
+narwhal|Monodon monoceros
+bottlenose|Tursiops truncatus
+orca|Orcinus orca
+spermW|Physeter macrocephalus
+pygmyspermW|Kogia breviceps

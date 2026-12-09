@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<!-- Document definition -->
+<!-- http://zlab.bu.edu/~phaverty/SupplementalData/CisML/cisml.dtd -->
+<!DOCTYPE cis-element-search[
+<!ELEMENT cis-element-search (program-name, parameters, (pattern | multi-pattern-scan)*)>
+<!ELEMENT program-name (#PCDATA)>
+<!ELEMENT parameters (
+  pattern-file, 
+  sequence-file, 
+  background-seq-file?,
+  pattern-pvalue-cutoff?,
+  sequence-pvalue-cutoff?,
+  site-pvalue-cutoff?,
+  sequence-filtering,
+  ANY*
+ )>
+<!ELEMENT command-line (#PCDATA)>
+<!ELEMENT pattern-file (#PCDATA)>
+<!ELEMENT sequence-file (#PCDATA)>
+<!ELEMENT background-seq-file (#PCDATA)>
+<!ELEMENT pattern-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-pvalue-cutoff (#PCDATA)>
+<!ELEMENT site-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-filtering EMPTY>
+<!ELEMENT multi-pattern-scan (pattern+, ANY*)>
+<!ELEMENT pattern (scanned-sequence+, ANY*)>
+<!ELEMENT scanned-sequence (matched-element*, ANY*)>
+<!ELEMENT matched-element (sequence)>
+<!ELEMENT sequence (#PCDATA)>
+<!ATTLIST cis-element-search
+xmlns:xsi CDATA #IMPLIED
+xmlns:mem CDATA #IMPLIED
+xsi:schemaLocation CDATA #IMPLIED
+>
+<!ATTLIST sequence-filtering
+on-off CDATA #REQUIRED
+type CDATA #IMPLIED
+>
+<!ATTLIST multi-pattern-scan
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+>
+<!ATTLIST pattern
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+pvalue CDATA #IMPLIED
+score CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST scanned-sequence
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+length CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST matched-element
+start CDATA #REQUIRED
+stop CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+clusterid CDATA #IMPLIED
+>
+
+]>
+<cis-element-search
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://zlab.bu.edu/schema/cisml cisml.xsd"
+  xmlns="http://zlab.bu.edu/schema/cisml"
+  xmlns:mem="http://noble.gs.washington.edu/meme"
+>
+<program-name>fimo</program-name>
+<parameters>
+<command-line>fimo --oc regulatory_analysis/results/bottlenose_pilot --bgfile regulatory_analysis/background/bottlenose_pilot.bg --thresh 1e-4 regulatory_analysis/motifs/PCNA_related_TFs.meme regulatory_analysis/sequences/bottlenose_regulatory_pilot_renamed.fasta</command-line>
+<pattern-file>regulatory_analysis/motifs/PCNA_related_TFs.meme</pattern-file>
+<sequence-file>regulatory_analysis/sequences/bottlenose_regulatory_pilot_renamed.fasta</sequence-file>
+<site-pvalue-cutoff>0.0001</site-pvalue-cutoff>
+<sequence-filtering on-off="off"/>
+</parameters>
+<pattern accession="MA0604.1" name="Atf1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1974" stop="1981" score="11.9667" pvalue="5.32e-05">
+<sequence>GTGACGTC</sequence>
+<mem:qvalue>0.636</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0106.3" name="TP53">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0024.3" name="E2F1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0079.5" name="SP1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1989" stop="1997" score="16.7126" pvalue="2.11e-06">
+<sequence>GGGGCGCGG</sequence>
+<mem:qvalue>0.0123</mem:qvalue>
+</matched-element>
+<matched-element start="1952" stop="1944" score="12.9885" pvalue="1.03e-05">
+<sequence>TGGGCGGAG</sequence>
+<mem:qvalue>0.0303</mem:qvalue>
+</matched-element>
+<matched-element start="1991" stop="1999" score="10.2644" pvalue="2.3e-05">
+<sequence>GGCGCGGGG</sequence>
+<mem:qvalue>0.0407</mem:qvalue>
+</matched-element>
+<matched-element start="1733" stop="1725" score="10.0115" pvalue="2.43e-05">
+<sequence>GGGGTGGGG</sequence>
+<mem:qvalue>0.0407</mem:qvalue>
+</matched-element>
+<matched-element start="1893" stop="1901" score="10.0115" pvalue="2.43e-05">
+<sequence>GGGGTGGGG</sequence>
+<mem:qvalue>0.0407</mem:qvalue>
+</matched-element>
+<matched-element start="1866" stop="1858" score="9.56322" pvalue="3.65e-05">
+<sequence>GGGACGGGG</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="1898" stop="1906" score="8.42529" pvalue="4.22e-05">
+<sequence>GGGGCGGAC</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="1867" stop="1859" score="8.09195" pvalue="4.85e-05">
+<sequence>GGGGACGGG</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="1563" stop="1571" score="7.47126" pvalue="6.72e-05">
+<sequence>GTGGCGGAG</sequence>
+<mem:qvalue>0.0492</mem:qvalue>
+</matched-element>
+<matched-element start="1861" stop="1853" score="6.5977" pvalue="8.79e-05">
+<sequence>GGGGCGTGA</sequence>
+<mem:qvalue>0.0542</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1468" stop="1476" score="17.954" pvalue="1.3e-06">
+<sequence>ggggagggg</sequence>
+<mem:qvalue>0.0123</mem:qvalue>
+</matched-element>
+<matched-element start="1625" stop="1633" score="9.81609" pvalue="2.94e-05">
+<sequence>tgggaggga</sequence>
+<mem:qvalue>0.043</mem:qvalue>
+</matched-element>
+<matched-element start="912" stop="920" score="7.72414" pvalue="5.51e-05">
+<sequence>tGGGAGGAA</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="1607" stop="1615" score="6.91954" pvalue="8.19e-05">
+<sequence>ggggtggga</sequence>
+<mem:qvalue>0.0533</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="877" stop="885" score="14.8621" pvalue="5.89e-06">
+<sequence>GGGGAGGGA</sequence>
+<mem:qvalue>0.023</mem:qvalue>
+</matched-element>
+<matched-element start="1711" stop="1719" score="8.09195" pvalue="4.85e-05">
+<sequence>GGGCAGGGG</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="215" stop="223" score="7.64368" pvalue="5.6e-05">
+<sequence>ggggagggt</sequence>
+<mem:qvalue>0.0468</mem:qvalue>
+</matched-element>
+<matched-element start="1882" stop="1874" score="7.51724" pvalue="6.06e-05">
+<sequence>GGGGAGAGG</sequence>
+<mem:qvalue>0.0473</mem:qvalue>
+</matched-element>
+<matched-element start="210" stop="218" score="7.3908" pvalue="7.6e-05">
+<sequence>gtggagggg</sequence>
+<mem:qvalue>0.0524</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0509.3" name="RFX1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1586" stop="1601" score="-2.55102" pvalue="8.86e-05">
+<sequence>GGTGGTCAAGACAACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0018.5" name="CREB1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="234" stop="241" score="10.0735" pvalue="7.5e-05">
+<sequence>TGACGACA</sequence>
+<mem:qvalue>0.346</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="272" stop="279" score="14.3015" pvalue="1.96e-05">
+<sequence>TGATGTCA</sequence>
+<mem:qvalue>0.235</mem:qvalue>
+</matched-element>
+<matched-element start="1358" stop="1351" score="9.83824" pvalue="8.69e-05">
+<sequence>TGGTGTCA</sequence>
+<mem:qvalue>0.346</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+</cis-element-search>

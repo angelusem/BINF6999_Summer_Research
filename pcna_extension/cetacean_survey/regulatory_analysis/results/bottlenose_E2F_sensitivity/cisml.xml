@@ -1,0 +1,3766 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<!-- Document definition -->
+<!-- http://zlab.bu.edu/~phaverty/SupplementalData/CisML/cisml.dtd -->
+<!DOCTYPE cis-element-search[
+<!ELEMENT cis-element-search (program-name, parameters, (pattern | multi-pattern-scan)*)>
+<!ELEMENT program-name (#PCDATA)>
+<!ELEMENT parameters (
+  pattern-file, 
+  sequence-file, 
+  background-seq-file?,
+  pattern-pvalue-cutoff?,
+  sequence-pvalue-cutoff?,
+  site-pvalue-cutoff?,
+  sequence-filtering,
+  ANY*
+ )>
+<!ELEMENT command-line (#PCDATA)>
+<!ELEMENT pattern-file (#PCDATA)>
+<!ELEMENT sequence-file (#PCDATA)>
+<!ELEMENT background-seq-file (#PCDATA)>
+<!ELEMENT pattern-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-pvalue-cutoff (#PCDATA)>
+<!ELEMENT site-pvalue-cutoff (#PCDATA)>
+<!ELEMENT sequence-filtering EMPTY>
+<!ELEMENT multi-pattern-scan (pattern+, ANY*)>
+<!ELEMENT pattern (scanned-sequence+, ANY*)>
+<!ELEMENT scanned-sequence (matched-element*, ANY*)>
+<!ELEMENT matched-element (sequence)>
+<!ELEMENT sequence (#PCDATA)>
+<!ATTLIST cis-element-search
+xmlns:xsi CDATA #IMPLIED
+xmlns:mem CDATA #IMPLIED
+xsi:schemaLocation CDATA #IMPLIED
+>
+<!ATTLIST sequence-filtering
+on-off CDATA #REQUIRED
+type CDATA #IMPLIED
+>
+<!ATTLIST multi-pattern-scan
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+>
+<!ATTLIST pattern
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+pvalue CDATA #IMPLIED
+score CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST scanned-sequence
+accession CDATA #REQUIRED
+name CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+length CDATA #IMPLIED
+db CDATA #IMPLIED
+lsid CDATA #IMPLIED
+>
+<!ATTLIST matched-element
+start CDATA #REQUIRED
+stop CDATA #REQUIRED
+score CDATA #IMPLIED
+pvalue CDATA #IMPLIED
+clusterid CDATA #IMPLIED
+>
+
+]>
+<cis-element-search
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://zlab.bu.edu/schema/cisml cisml.xsd"
+  xmlns="http://zlab.bu.edu/schema/cisml"
+  xmlns:mem="http://noble.gs.washington.edu/meme"
+>
+<program-name>fimo</program-name>
+<parameters>
+<command-line>fimo --o regulatory_analysis/results/bottlenose_E2F_sensitivity --bgfile regulatory_analysis/background/bottlenose_pilot.bg --thresh 0.01 regulatory_analysis/motifs/E2F_family.meme regulatory_analysis/sequences/bottlenose_regulatory_pilot_renamed.fasta</command-line>
+<pattern-file>regulatory_analysis/motifs/E2F_family.meme</pattern-file>
+<sequence-file>regulatory_analysis/sequences/bottlenose_regulatory_pilot_renamed.fasta</sequence-file>
+<site-pvalue-cutoff>0.01</site-pvalue-cutoff>
+<sequence-filtering on-off="off"/>
+</parameters>
+<pattern accession="MA0758.1" name="E2F7">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1810" stop="1797" score="-9.05" pvalue="0.000133">
+<sequence>AATCCCCGCCTTTT</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1235" stop="1222" score="-12.15" pvalue="0.000237">
+<sequence>CATTTCAGCCAAAA</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1807" stop="1820" score="-13.7333" pvalue="0.000319">
+<sequence>GATTCCCGCCGGTC</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="785" stop="772" score="-17.6" pvalue="0.000606">
+<sequence>CTCTCCCTCTAGAA</sequence>
+<mem:qvalue>0.723</mem:qvalue>
+</matched-element>
+<matched-element start="1574" stop="1561" score="-18.7667" pvalue="0.000735">
+<sequence>CTCCTCCGCCACAT</sequence>
+<mem:qvalue>0.73</mem:qvalue>
+</matched-element>
+<matched-element start="807" stop="820" score="-21.4667" pvalue="0.00115">
+<sequence>TTTTGAAGCCATAA</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1107" stop="1120" score="-21.5167" pvalue="0.00116">
+<sequence>AACTTGCGCCAATC</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1510" stop="1497" score="-22.1333" pvalue="0.00128">
+<sequence>TTTTCTCTACAAAT</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1669" stop="1656" score="-22.55" pvalue="0.00137">
+<sequence>ATTTCCGGCCTCGA</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="169" stop="156" score="-22.6667" pvalue="0.00139">
+<sequence>CTCTGCCACCCATT</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1120" stop="1107" score="-23.4667" pvalue="0.00157">
+<sequence>GATTGGCGCAAGTT</sequence>
+<mem:qvalue>0.797</mem:qvalue>
+</matched-element>
+<matched-element start="1872" stop="1885" score="-23.7167" pvalue="0.00162">
+<sequence>CGCACCCTCCAATA</sequence>
+<mem:qvalue>0.797</mem:qvalue>
+</matched-element>
+<matched-element start="1969" stop="1956" score="-24.4167" pvalue="0.00179">
+<sequence>CTGCCCCGCCTGCT</sequence>
+<mem:qvalue>0.798</mem:qvalue>
+</matched-element>
+<matched-element start="180" stop="193" score="-26.2167" pvalue="0.00232">
+<sequence>AATTCCAGAGACAA</sequence>
+<mem:qvalue>0.891</mem:qvalue>
+</matched-element>
+<matched-element start="1918" stop="1905" score="-28.2833" pvalue="0.00314">
+<sequence>GCTCCGCACGAAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1563" stop="1550" score="-28.5833" pvalue="0.00329">
+<sequence>CATACACACCAAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="907" stop="920" score="-29.25" pvalue="0.00362">
+<sequence>aatccacaccaaga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1616" stop="1603" score="-30.2667" pvalue="0.00417">
+<sequence>CCTTGTAGCCTAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1907" stop="1894" score="-30.3833" pvalue="0.00424">
+<sequence>AGTCCGCCCCACCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1719" stop="1732" score="-30.6167" pvalue="0.00436">
+<sequence>gaccccccccaccc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1692" stop="1679" score="-31.7333" pvalue="0.00506">
+<sequence>ATCTCCCTCTTGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="725" stop="738" score="-31.8333" pvalue="0.00512">
+<sequence>gaggcccgcgtact</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1728" stop="1741" score="-32.4167" pvalue="0.00552">
+<sequence>cacccccactataG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1408" stop="1421" score="-32.5333" pvalue="0.0056">
+<sequence>TGTACCTGGCATAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1025" stop="1012" score="-32.6167" pvalue="0.00566">
+<sequence>ATATCCCTCCTTTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1595" stop="1582" score="-33.1667" pvalue="0.00607">
+<sequence>CTTGACCACCAGCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="544" stop="531" score="-33.4667" pvalue="0.0063">
+<sequence>TTCTAGCGCTTTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1296" stop="1309" score="-33.7333" pvalue="0.00652">
+<sequence>TCTTCGATCCAGCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1768" stop="1755" score="-34.6667" pvalue="0.00736">
+<sequence>AAGTCCGGCCGACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1644" stop="1631" score="-34.6833" pvalue="0.00738">
+<sequence>AAATCCAGCCTGCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1209" stop="1196" score="-35.2" pvalue="0.00788">
+<sequence>TCATTTCGCCTAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="977" stop="964" score="-35.45" pvalue="0.00815">
+<sequence>AGTTGCTTCTAATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="645" stop="632" score="-35.8167" pvalue="0.00854">
+<sequence>GCTCCGCGGCATGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="820" stop="807" score="-35.85" pvalue="0.00858">
+<sequence>TTATGGCTTCAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1207" stop="1194" score="-35.8667" pvalue="0.0086">
+<sequence>ATTTCGCCTAATTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1008" stop="995" score="-6.68333" pvalue="8.55e-05">
+<sequence>ATTTCCCGTAAAAA</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1558" stop="1545" score="-10.35" pvalue="0.000167">
+<sequence>GCTTCCCACTAACT</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="922" stop="909" score="-12.5333" pvalue="0.000254">
+<sequence>GATTCCTCCCAGAA</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="110" stop="97" score="-22.65" pvalue="0.00138">
+<sequence>CTTACCTTCCAAAA</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="125" stop="138" score="-22.8167" pvalue="0.00142">
+<sequence>ATTTCCCTACGAAT</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="126" stop="139" score="-26.05" pvalue="0.00226">
+<sequence>TTTCCCTACGAATG</sequence>
+<mem:qvalue>0.891</mem:qvalue>
+</matched-element>
+<matched-element start="995" stop="1008" score="-27.9833" pvalue="0.00301">
+<sequence>tttttacggGAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="536" stop="523" score="-28.6833" pvalue="0.00334">
+<sequence>ATTTCCCTAGTGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="919" stop="906" score="-28.8167" pvalue="0.0034">
+<sequence>TCCTCCCAGAAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1653" stop="1640" score="-29.5167" pvalue="0.00376">
+<sequence>TCTTCCCTCTTGCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="977" stop="964" score="-29.9333" pvalue="0.00397">
+<sequence>GATTCCTGTCATTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1009" stop="996" score="-30.4167" pvalue="0.00426">
+<sequence>TATTTCCCGTAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1919" stop="1932" score="-30.8" pvalue="0.00448">
+<sequence>TTCTCCTGATATaa</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1430" stop="1417" score="-31.3833" pvalue="0.00483">
+<sequence>TATTCCCGTCTTGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="135" stop="148" score="-31.6667" pvalue="0.00501">
+<sequence>GAATGCCTCCATTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="623" stop="610" score="-31.85" pvalue="0.00513">
+<sequence>TTTTGTCACAAACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="271" stop="258" score="-32.1" pvalue="0.0053">
+<sequence>GCTTCCCAGTTGAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="675" stop="688" score="-32.1833" pvalue="0.00535">
+<sequence>CTTTCACATTAATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="610" stop="623" score="-32.5667" pvalue="0.00563">
+<sequence>TGTTTGTGACAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1422" stop="1409" score="-33.1" pvalue="0.00601">
+<sequence>TCTTGCCCCTAGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="29" stop="16" score="-33.85" pvalue="0.00662">
+<sequence>AATTTCTACCAGTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1172" stop="1159" score="-34.2333" pvalue="0.00696">
+<sequence>GTGTCCTGTCTATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="350" stop="337" score="-34.4833" pvalue="0.00719">
+<sequence>CTTTGCAAGCATAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="405" stop="418" score="-35.3167" pvalue="0.00801">
+<sequence>TTTTCATGCTAGTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1917" stop="1930" score="-35.35" pvalue="0.00804">
+<sequence>AATTCTCCTGATAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="421" stop="434" score="-35.8667" pvalue="0.0086">
+<sequence>GCCTCAAGCAAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1636" stop="1623" score="-36.2833" pvalue="0.00909">
+<sequence>CCCTCCCTCCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1640" stop="1627" score="-36.3833" pvalue="0.0092">
+<sequence>ATCTCCCTCCCTCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1618" stop="1605" score="-36.7833" pvalue="0.00967">
+<sequence>CTATCCCACCCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1074" stop="1087" score="-36.9" pvalue="0.00983">
+<sequence>caatcccactactg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="436" stop="449" score="-10.0333" pvalue="0.000157">
+<sequence>CTTTCCAGCCACCT</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="648" stop="661" score="-13.55" pvalue="0.000308">
+<sequence>CATTCCCAGCAAAG</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1235" stop="1222" score="-14.0667" pvalue="0.000338">
+<sequence>TTCCCCCGCTTATT</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1237" stop="1224" score="-18.5" pvalue="0.000702">
+<sequence>CTTTCCCCCGCTTA</sequence>
+<mem:qvalue>0.73</mem:qvalue>
+</matched-element>
+<matched-element start="577" stop="590" score="-20.0167" pvalue="0.0009">
+<sequence>CTTCCACCCCACAA</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1301" stop="1314" score="-20.25" pvalue="0.000939">
+<sequence>ACTTCCAACgagaa</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="1348" stop="1361" score="-21.9167" pvalue="0.00124">
+<sequence>GATTGACACCATAT</sequence>
+<mem:qvalue>0.771</mem:qvalue>
+</matched-element>
+<matched-element start="687" stop="700" score="-23.9333" pvalue="0.00167">
+<sequence>ATCTCTCAGCAAAA</sequence>
+<mem:qvalue>0.797</mem:qvalue>
+</matched-element>
+<matched-element start="1236" stop="1223" score="-24.4833" pvalue="0.00181">
+<sequence>TTTCCCCCGCTTAT</sequence>
+<mem:qvalue>0.798</mem:qvalue>
+</matched-element>
+<matched-element start="221" stop="208" score="-25.45" pvalue="0.00207">
+<sequence>CCTCCCCTCCACCT</sequence>
+<mem:qvalue>0.881</mem:qvalue>
+</matched-element>
+<matched-element start="888" stop="875" score="-25.7833" pvalue="0.00217">
+<sequence>TATTCCCTCCCCAC</sequence>
+<mem:qvalue>0.891</mem:qvalue>
+</matched-element>
+<matched-element start="1257" stop="1270" score="-26.6667" pvalue="0.00247">
+<sequence>CACTACAGCGAAAT</sequence>
+<mem:qvalue>0.922</mem:qvalue>
+</matched-element>
+<matched-element start="579" stop="592" score="-28.4" pvalue="0.0032">
+<sequence>TCCACCCCACAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="700" stop="687" score="-28.6833" pvalue="0.00334">
+<sequence>TTTTGCTGAGAGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1821" stop="1808" score="-28.85" pvalue="0.00342">
+<sequence>GATTCCCAACTGCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="682" stop="669" score="-29.8" pvalue="0.00391">
+<sequence>CTTTCCTGAGATCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="629" stop="642" score="-29.8833" pvalue="0.00395">
+<sequence>TCTTCTCCCCTCAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="631" stop="644" score="-30.6833" pvalue="0.00441">
+<sequence>TTCTCCCCTCAGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="649" stop="662" score="-30.8167" pvalue="0.00449">
+<sequence>ATTCCCAGCAAAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="365" stop="352" score="-31.0667" pvalue="0.00465">
+<sequence>CACCCCCGCTAGCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="576" stop="589" score="-31.1" pvalue="0.00467">
+<sequence>CCTTCCACCCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1341" stop="1328" score="-31.9333" pvalue="0.00518">
+<sequence>GTGTTCCTCTAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="374" stop="361" score="-32.2833" pvalue="0.00542">
+<sequence>TTACCCCACCACCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1874" stop="1887" score="-32.7167" pvalue="0.00573">
+<sequence>cctctcccccaacc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="580" stop="593" score="-33" pvalue="0.00594">
+<sequence>CCACCCCACAAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1540" stop="1553" score="-33.4667" pvalue="0.0063">
+<sequence>TTTTGGAGACATTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="95" stop="82" score="-33.7667" pvalue="0.00655">
+<sequence>GTCTGCTCTCAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="555" stop="568" score="-34" pvalue="0.00675">
+<sequence>CTTCGCCATGAGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1875" stop="1888" score="-34" pvalue="0.00675">
+<sequence>ctctcccccaaccc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="887" stop="874" score="-34.15" pvalue="0.00689">
+<sequence>ATTCCCTCCCCACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="661" stop="648" score="-34.2" pvalue="0.00693">
+<sequence>CTTTGCTGGGAATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1989" stop="1976" score="-34.6833" pvalue="0.00738">
+<sequence>TCTTACCCCGAGCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1388" stop="1375" score="-34.7667" pvalue="0.00745">
+<sequence>TTCTGCATCCAGTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1553" stop="1540" score="-35.1833" pvalue="0.00787">
+<sequence>AAATGTCTCCAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="897" stop="884" score="-35.2" pvalue="0.00788">
+<sequence>TCTTCCCAATATTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1238" stop="1225" score="-35.3167" pvalue="0.00801">
+<sequence>TCTTTCCCCCGCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1340" stop="1327" score="-35.9" pvalue="0.00864">
+<sequence>TGTTCCTCTAAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1034" stop="1047" score="-36.1" pvalue="0.00887">
+<sequence>AATTCTCGAAACAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1236" stop="1249" score="-36.1167" pvalue="0.00889">
+<sequence>AGAGCCAGCCACAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1493" stop="1506" score="-36.1167" pvalue="0.00889">
+<sequence>TTCAGACGCCTAAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1106" stop="1093" score="-36.7833" pvalue="0.00967">
+<sequence>TTCTTCCGTCTTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="131" stop="118" score="-36.8" pvalue="0.0097">
+<sequence>CTTTCTGTCCACTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1917" stop="1904" score="-36.9333" pvalue="0.00988">
+<sequence>GATTAGCACTTAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0024.3" name="E2F1">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1623" stop="1612" score="4.95" pvalue="0.00056">
+<sequence>AGAGCCGCCTTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1612" stop="1623" score="4.61667" pvalue="0.000618">
+<sequence>CAAGGCGGCTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="532" stop="543" score="4" pvalue="0.000737">
+<sequence>AAAAGCGCtaga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1999" stop="1988" score="3.85" pvalue="0.000768">
+<sequence>CCCCGCGCCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1108" stop="1119" score="3.68333" pvalue="0.000804">
+<sequence>ACTTGCGCCAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1988" stop="1999" score="3.6" pvalue="0.000821">
+<sequence>AGGGGCGCGGGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1826" stop="1815" score="3.18333" pvalue="0.000917">
+<sequence>ATAGGCGACCGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="651" stop="640" score="3.01667" pvalue="0.000959">
+<sequence>CTAGCCGCTCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="644" stop="633" score="2.93333" pvalue="0.000979">
+<sequence>CTCCGCGGCATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="543" stop="532" score="2.68333" pvalue="0.00105">
+<sequence>TCTAGCGCTTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="633" stop="644" score="2.65" pvalue="0.00105">
+<sequence>catgccgcggag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1808" stop="1819" score="2.28333" pvalue="0.00116">
+<sequence>ATTCCCGCCGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1819" stop="1808" score="2" pvalue="0.00124">
+<sequence>ACCGGCGGGAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1809" stop="1798" score="1.66667" pvalue="0.00135">
+<sequence>ATCCCCGCCTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1798" stop="1809" score="1.48333" pvalue="0.00141">
+<sequence>AAAGGCGGGGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="640" stop="651" score="1.21667" pvalue="0.0015">
+<sequence>cggagcggctag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1826" stop="1837" score="0.9" pvalue="0.00162">
+<sequence>TCAGCCGGCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="157" stop="168" score="0.566667" pvalue="0.00176">
+<sequence>ATGGGTGGCAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1837" stop="1826" score="0.516667" pvalue="0.00178">
+<sequence>AGGGCCGGCTGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1845" stop="1856" score="0.383333" pvalue="0.00184">
+<sequence>CGCAGCGCTCAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1703" stop="1692" score="0.35" pvalue="0.00185">
+<sequence>TGTGGTGCTTCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="605" stop="616" score="0.316667" pvalue="0.00187">
+<sequence>gttcgtgcccgg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1856" stop="1845" score="-0.133333" pvalue="0.00207">
+<sequence>GTGAGCGCTGCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="737" stop="726" score="-0.4" pvalue="0.0022">
+<sequence>GTACGCGGGCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1119" stop="1108" score="-0.683333" pvalue="0.00235">
+<sequence>ATTGGCGCAAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1924" stop="1913" score="-1" pvalue="0.00252">
+<sequence>GTACCCGCTCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1968" stop="1957" score="-1.21667" pvalue="0.00265">
+<sequence>TGCCCCGCCTGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="726" stop="737" score="-1.6" pvalue="0.00288">
+<sequence>aggcccgcgtac</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1957" stop="1968" score="-1.73333" pvalue="0.00297">
+<sequence>GCAGGCGGGGCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="648" stop="659" score="-1.75" pvalue="0.00298">
+<sequence>ctaggcccgtga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1908" stop="1897" score="-2.58333" pvalue="0.00356">
+<sequence>AAGTCCGCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1942" stop="1953" score="-3.08333" pvalue="0.00396">
+<sequence>CTCTCCGCCCAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="724" stop="735" score="-3.21667" pvalue="0.00408">
+<sequence>agaggcccgcgt</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1913" stop="1924" score="-3.36667" pvalue="0.00421">
+<sequence>CGGAGCGGGTAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1386" stop="1397" score="-3.48333" pvalue="0.00431">
+<sequence>AGAGGTGCTGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1906" stop="1917" score="-3.65" pvalue="0.00446">
+<sequence>CTTCGTGCGGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1906" stop="1895" score="-3.66667" pvalue="0.00448">
+<sequence>GTCCGCCCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1851" stop="1840" score="-3.81667" pvalue="0.00462">
+<sequence>CGCTGCGCCTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1880" stop="1869" score="-4.08333" pvalue="0.00488">
+<sequence>GAGGGTGCGGAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1573" stop="1562" score="-4.2" pvalue="0.005">
+<sequence>TCCTCCGCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1657" stop="1668" score="-4.25" pvalue="0.00505">
+<sequence>CGAGGCCGGAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1583" stop="1594" score="-4.63333" pvalue="0.00547">
+<sequence>GCTGGTGGTCAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1961" stop="1950" score="-4.86667" pvalue="0.00574">
+<sequence>CCTGCTGCCTGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1973" stop="1962" score="-4.88333" pvalue="0.00576">
+<sequence>CACGCTGCCCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="576" stop="587" score="-5.01667" pvalue="0.00592">
+<sequence>gagtccgcctac</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1829" stop="1840" score="-5.35" pvalue="0.00632">
+<sequence>GCCGGCCCTCAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1815" stop="1826" score="-5.45" pvalue="0.00645">
+<sequence>CCGGTCGCCTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1997" stop="1986" score="-5.56667" pvalue="0.0066">
+<sequence>CCGCGCCCCTCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="570" stop="559" score="-5.83333" pvalue="0.00696">
+<sequence>CACTGCGCTACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1051" stop="1062" score="-5.93333" pvalue="0.0071">
+<sequence>TGAAGTGCTCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1764" stop="1753" score="-6" pvalue="0.00719">
+<sequence>CCGGCCGACTGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="168" stop="157" score="-6.16667" pvalue="0.00744">
+<sequence>TCTGCCACCCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="708" stop="719" score="-6.33333" pvalue="0.00769">
+<sequence>agaggccacaac</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="208" stop="197" score="-6.35" pvalue="0.00771">
+<sequence>AAGAGTGCTCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1692" stop="1703" score="-6.38333" pvalue="0.00776">
+<sequence>TGAAGCACCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1853" stop="1864" score="-6.5" pvalue="0.00794">
+<sequence>TCACGCCCCGTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1669" stop="1658" score="-6.8" pvalue="0.00841">
+<sequence>ATTTCCGGCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1787" stop="1798" score="-6.85" pvalue="0.0085">
+<sequence>GAACGTGACAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1718" stop="1729" score="-6.86667" pvalue="0.00852">
+<sequence>cgacccccccca</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1939" stop="1928" score="-6.88333" pvalue="0.00855">
+<sequence>TACAGAGCCAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1928" stop="1939" score="-7.03333" pvalue="0.00879">
+<sequence>ATTGGCTCTGTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="556" stop="545" score="-7.06667" pvalue="0.00885">
+<sequence>GGAAGCCCCTCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="131" stop="142" score="-7.45" pvalue="0.00951">
+<sequence>GGAAGTGCTAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="308" stop="319" score="-7.61667" pvalue="0.00982">
+<sequence>ACGAGTGCTTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1756" stop="1767" score="-7.61667" pvalue="0.00982">
+<sequence>GTCGGCCGGACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1838" stop="1827" score="-7.66667" pvalue="0.00991">
+<sequence>GAGGGCCGGCTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1981" stop="1970" score="-1.58333" pvalue="0.00287">
+<sequence>CACTGCGCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="256" stop="245" score="-2.33333" pvalue="0.00338">
+<sequence>AAAGGCCCTCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1583" stop="1594" score="-3.63333" pvalue="0.00445">
+<sequence>ctcggtgctttg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1606" stop="1617" score="-4.1" pvalue="0.0049">
+<sequence>aggggtgggata</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1229" stop="1218" score="-4.53333" pvalue="0.00536">
+<sequence>ATATGTGCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1421" stop="1410" score="-4.91667" pvalue="0.0058">
+<sequence>CTTGCCCCTAGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1967" stop="1978" score="-5.06667" pvalue="0.00597">
+<sequence>cctggtggcgca</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1605" stop="1594" score="-5.13333" pvalue="0.00606">
+<sequence>CTAGGTGGTCAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1138" stop="1127" score="-5.2" pvalue="0.00614">
+<sequence>CATTGCGGTACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="398" stop="387" score="-5.71667" pvalue="0.0068">
+<sequence>CAAGCTGCTATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="643" stop="632" score="-5.98333" pvalue="0.00717">
+<sequence>GCAGCTGCTCAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1568" stop="1557" score="-6.1" pvalue="0.00734">
+<sequence>CTATGCGGCTGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="636" stop="647" score="-6.11667" pvalue="0.00736">
+<sequence>GCAGCTGCCTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="136" stop="147" score="-6.25" pvalue="0.00756">
+<sequence>AATGCCTCCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1546" stop="1557" score="-6.25" pvalue="0.00756">
+<sequence>gttagtgggaag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="147" stop="136" score="-6.48333" pvalue="0.00792">
+<sequence>AATGGAGGCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1620" stop="1631" score="-6.68333" pvalue="0.00823">
+<sequence>gagggtgggagg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1970" stop="1981" score="-6.71667" pvalue="0.00828">
+<sequence>ggtggcgcagtg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1501" stop="1512" score="-6.86667" pvalue="0.00852">
+<sequence>gagagtggcatg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1422" stop="1411" score="-7.48333" pvalue="0.00957">
+<sequence>TCTTGCCCCTAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="308" stop="319" score="-0.933333" pvalue="0.00249">
+<sequence>TGTGGAGCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="310" stop="321" score="-1.13333" pvalue="0.0026">
+<sequence>TGGAGCCCCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1905" stop="1916" score="-1.13333" pvalue="0.0026">
+<sequence>TTAAGTGCTAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="319" stop="308" score="-1.41667" pvalue="0.00277">
+<sequence>TGGGGCTCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1505" stop="1494" score="-2.25" pvalue="0.00331">
+<sequence>TTAGGCGTCTGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1494" stop="1505" score="-2.88333" pvalue="0.0038">
+<sequence>TCAGACGCCTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1234" stop="1223" score="-3" pvalue="0.00389">
+<sequence>TCCCCCGCTTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1223" stop="1234" score="-3.11667" pvalue="0.00399">
+<sequence>ATAAGCGGGGGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="513" stop="524" score="-3.16667" pvalue="0.00403">
+<sequence>ACCAGTGCCAAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="451" stop="440" score="-3.61667" pvalue="0.00443">
+<sequence>CTAGGTGGCTGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="660" stop="649" score="-4.18333" pvalue="0.00498">
+<sequence>TTTGCTGGGAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1458" stop="1447" score="-4.26667" pvalue="0.00507">
+<sequence>TTAGCTGGCTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1123" stop="1134" score="-4.5" pvalue="0.00532">
+<sequence>TAGGGTCCCAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="976" stop="965" score="-5.25" pvalue="0.0062">
+<sequence>TTAGCTGCTGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="364" stop="353" score="-5.6" pvalue="0.00665">
+<sequence>ACCCCCGCTAGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="321" stop="310" score="-5.8" pvalue="0.00691">
+<sequence>AATGGGGCTCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1236" stop="1225" score="-6.11667" pvalue="0.00736">
+<sequence>TTTCCCCCGCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="353" stop="364" score="-6.56667" pvalue="0.00805">
+<sequence>GCTAGCGGGGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1604" stop="1615" score="-6.9" pvalue="0.00858">
+<sequence>CTGAGTGACCAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="546" stop="557" score="-7.06667" pvalue="0.00885">
+<sequence>CTAGACGCTCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="362" stop="373" score="-7.5" pvalue="0.0096">
+<sequence>GGTGGTGGGGTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1360" stop="1349" score="-7.61667" pvalue="0.00982">
+<sequence>TATGGTGTCAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1977" stop="1966" score="-7.65" pvalue="0.00988">
+<sequence>CCTGGTGACCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0864.3" name="E2F2">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1120" stop="1108" score="8.77778" pvalue="0.000172">
+<sequence>GATTGGCGCAAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1107" stop="1119" score="6.11111" pvalue="0.00043">
+<sequence>AACTTGCGCCAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="2000" stop="1988" score="5.59259" pvalue="0.000504">
+<sequence>ACCCCGCGCCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="544" stop="532" score="4.81481" pvalue="0.000638">
+<sequence>TTCTAGCGCTTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1839" stop="1851" score="3.53704" pvalue="0.000924">
+<sequence>AGAAGGCGCAGCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1624" stop="1612" score="3.35185" pvalue="0.000975">
+<sequence>AAGAGCCGCCTTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1987" stop="1999" score="3.31481" pvalue="0.000985">
+<sequence>GAGGGGCGCGGGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="558" stop="570" score="2.92593" pvalue="0.0011">
+<sequence>tggtagcgcagtg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1810" stop="1798" score="2.62963" pvalue="0.0012">
+<sequence>AATCCCCGCCTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1896" stop="1908" score="2.5" pvalue="0.00124">
+<sequence>GTGGGGCGGACTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1611" stop="1623" score="2.35185" pvalue="0.00129">
+<sequence>ACAAGGCGGCTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="738" stop="726" score="2.09259" pvalue="0.00139">
+<sequence>AGTACGCGGGCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="645" stop="633" score="1.51852" pvalue="0.00163">
+<sequence>GCTCCGCGGCATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1807" stop="1819" score="1" pvalue="0.00189">
+<sequence>GATTCCCGCCGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="588" stop="576" score="0.777778" pvalue="0.002">
+<sequence>GGTAGGCGGACTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1868" stop="1880" score="0.555556" pvalue="0.00213">
+<sequence>AGTCCGCACCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="632" stop="644" score="0.518519" pvalue="0.00215">
+<sequence>acatgccgcggag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1797" stop="1809" score="0.5" pvalue="0.00216">
+<sequence>AAAAGGCGGGGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="531" stop="543" score="0.0925926" pvalue="0.00241">
+<sequence>TAAAAGCGCtaga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1820" stop="1808" score="-0.0925926" pvalue="0.00253">
+<sequence>GACCGGCGGGAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1065" stop="1053" score="-0.203704" pvalue="0.00261">
+<sequence>AAAAGGAGCACTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1691" stop="1703" score="-0.203704" pvalue="0.00261">
+<sequence>ATGAAGCACCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="617" stop="605" score="-0.277778" pvalue="0.00266">
+<sequence>TCCGGGCACGAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1196" stop="1208" score="-0.314815" pvalue="0.00268">
+<sequence>attaggcGAAATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1852" stop="1840" score="-0.518519" pvalue="0.00283">
+<sequence>GCGCTGCGCCTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="725" stop="737" score="-1.14815" pvalue="0.00333">
+<sequence>gaggcccgcgtac</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="194" stop="206" score="-1.24074" pvalue="0.00341">
+<sequence>TAGAGGAGCACTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1857" stop="1845" score="-1.59259" pvalue="0.00372">
+<sequence>CGTGAGCGCTGCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="807" stop="819" score="-1.7963" pvalue="0.00392">
+<sequence>TTTTGAAGCCATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1925" stop="1913" score="-1.7963" pvalue="0.00392">
+<sequence>TGTACCCGCTCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1956" stop="1968" score="-1.92593" pvalue="0.00404">
+<sequence>AGCAGGCGGGGCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1561" stop="1573" score="-2.11111" pvalue="0.00423">
+<sequence>ATGTGGCGGAGGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1844" stop="1856" score="-2.24074" pvalue="0.00437">
+<sequence>GCGCAGCGCTCAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="703" stop="691" score="-2.44444" pvalue="0.00459">
+<sequence>TTGCGGAGCACAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1918" stop="1906" score="-2.5" pvalue="0.00465">
+<sequence>GCTCCGCACGAAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1940" stop="1928" score="-2.51852" pvalue="0.00467">
+<sequence>CTACAGAGCCAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="682" stop="694" score="-2.83333" pvalue="0.00503">
+<sequence>gtccggagcctgt</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1827" stop="1815" score="-2.85185" pvalue="0.00505">
+<sequence>GATAGGCGACCGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1927" stop="1939" score="-2.88889" pvalue="0.0051">
+<sequence>GATTGGCTCTGTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="639" stop="651" score="-3" pvalue="0.00524">
+<sequence>gcggagcggctag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1398" stop="1386" score="-3.11111" pvalue="0.00537">
+<sequence>TATCAGCACCTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1825" stop="1837" score="-3.22222" pvalue="0.00551">
+<sequence>ATCAGCCGGCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="652" stop="640" score="-3.40741" pvalue="0.00576">
+<sequence>CCTAGCCGCTCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1814" stop="1826" score="-3.51852" pvalue="0.0059">
+<sequence>GCCGGTCGCCTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="169" stop="157" score="-3.61111" pvalue="0.00603">
+<sequence>CTCTGCCACCCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1954" stop="1942" score="-3.90741" pvalue="0.00645">
+<sequence>CCTGGGCGGAGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1222" stop="1234" score="-4.03704" pvalue="0.00664">
+<sequence>TTTTGGCTGAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="345" stop="357" score="-4.40741" pvalue="0.00721">
+<sequence>ATTACGCACATGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1025" stop="1013" score="-4.42593" pvalue="0.00724">
+<sequence>ATATCCCTCCTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="575" stop="587" score="-4.5" pvalue="0.00736">
+<sequence>agagtccgcctac</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1909" stop="1897" score="-4.53704" pvalue="0.00742">
+<sequence>GAAGTCCGCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1910" stop="1922" score="-4.68519" pvalue="0.00766">
+<sequence>GTGCGGAGCGGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1969" stop="1957" score="-4.68519" pvalue="0.00766">
+<sequence>CTGCCCCGCCTGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1850" stop="1862" score="-4.74074" pvalue="0.00776">
+<sequence>CGCTCACGCCCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="473" stop="461" score="-4.92593" pvalue="0.00808">
+<sequence>ATGTAGCACAAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1912" stop="1924" score="-5.05556" pvalue="0.00831">
+<sequence>GCGGAGCGGGTAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1941" stop="1953" score="-5.12963" pvalue="0.00844">
+<sequence>TCTCTCCGCCCAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1627" stop="1615" score="-5.42593" pvalue="0.00899">
+<sequence>AGAAAGAGCCGCC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1147" stop="1159" score="-5.44444" pvalue="0.00903">
+<sequence>TATGAGCACAGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="196" stop="208" score="-5.64815" pvalue="0.00942">
+<sequence>GAGGAGCACTCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="637" stop="649" score="-5.81481" pvalue="0.00976">
+<sequence>ccgcggagcggct</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1969" stop="1981" score="7.64815" pvalue="0.000259">
+<sequence>tggtggcgcagtg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1217" stop="1229" score="1.72222" pvalue="0.00155">
+<sequence>atgtggcacatat</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="148" stop="136" score="-0.203704" pvalue="0.00261">
+<sequence>AAATGGAGGCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1126" stop="1138" score="-0.388889" pvalue="0.00273">
+<sequence>atgtaccgcaatg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1982" stop="1970" score="-1.64815" pvalue="0.00377">
+<sequence>CCACTGCGCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="135" stop="147" score="-2.74074" pvalue="0.00492">
+<sequence>GAATGCCTCCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1556" stop="1568" score="-2.74074" pvalue="0.00492">
+<sequence>agcagccgcatag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1618" stop="1606" score="-4.92593" pvalue="0.00808">
+<sequence>CTATCCCACCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1173" stop="1185" score="-5.25926" pvalue="0.00868">
+<sequence>ggaagcagcctaa</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1595" stop="1583" score="-5.7963" pvalue="0.00972">
+<sequence>ACAAAGCACCGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="307" stop="319" score="6.01852" pvalue="0.000443">
+<sequence>TTGTGGAGCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="320" stop="308" score="2.88889" pvalue="0.00111">
+<sequence>ATGGGGCTCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1540" stop="1552" score="-0.5" pvalue="0.00282">
+<sequence>TTTTGGAGACATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1493" stop="1505" score="-0.666667" pvalue="0.00294">
+<sequence>TTCAGACGCCTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1554" stop="1566" score="-2.05556" pvalue="0.00417">
+<sequence>AAAAAGAGCCTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1567" stop="1555" score="-3" pvalue="0.00524">
+<sequence>GTAAGGCTCTTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="545" stop="557" score="-3.09259" pvalue="0.00535">
+<sequence>ACTAGACGCTCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="875" stop="887" score="-3.24074" pvalue="0.00554">
+<sequence>GTGGGGAGGGAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="436" stop="448" score="-3.59259" pvalue="0.006">
+<sequence>CTTTCCAGCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1235" stop="1223" score="-4.03704" pvalue="0.00664">
+<sequence>TTCCCCCGCTTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="240" stop="252" score="-4.09259" pvalue="0.00672">
+<sequence>TTGAAGAGCTCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1506" stop="1494" score="-4.18519" pvalue="0.00686">
+<sequence>CTTAGGCGTCTGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1348" stop="1360" score="-4.44444" pvalue="0.00727">
+<sequence>GATTGACACCATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1917" stop="1905" score="-4.87037" pvalue="0.00798">
+<sequence>GATTAGCACTTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1236" stop="1248" score="-4.94444" pvalue="0.00811">
+<sequence>AGAGCCAGCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1232" stop="1244" score="-4.98148" pvalue="0.00818">
+<sequence>GGAAAGAGCCAGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1245" stop="1233" score="-5.01852" pvalue="0.00824">
+<sequence>GGCTGGCTCTTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="888" stop="876" score="-5.24074" pvalue="0.00864">
+<sequence>TATTCCCTCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="449" stop="437" score="-5.25926" pvalue="0.00868">
+<sequence>AGGTGGCTGGAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1154" stop="1166" score="-5.33333" pvalue="0.00881">
+<sequence>TGAgggagacaat</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="83" stop="95" score="-5.40741" pvalue="0.00895">
+<sequence>TTTGAGAGCAGAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="565" stop="553" score="-5.53704" pvalue="0.0092">
+<sequence>TCATGGCGAAGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1249" stop="1237" score="-5.66667" pvalue="0.00946">
+<sequence>ATGTGGCTGGCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="677" stop="689" score="-5.7963" pvalue="0.00972">
+<sequence>GGAAAGCACAATC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="560" stop="548" score="-5.81481" pvalue="0.00976">
+<sequence>GCGAAGAGCGTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="564" stop="576" score="-5.87037" pvalue="0.00987">
+<sequence>GAGATGCACCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="525" stop="513" score="-5.88889" pvalue="0.00991">
+<sequence>CCTTGGCACTGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0469.4" name="E2F3">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="820" stop="807" score="-1.58696" pvalue="0.000271">
+<sequence>TTATGGCTTCAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="807" stop="820" score="-1.76087" pvalue="0.000282">
+<sequence>TTTTGAAGCCATAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="544" stop="531" score="-8.78261" pvalue="0.00131">
+<sequence>TTCTAGCGCTTTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="531" stop="544" score="-8.8913" pvalue="0.00134">
+<sequence>TAAAAGCGCtagaa</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1107" stop="1120" score="-13.0435" pvalue="0.00298">
+<sequence>AACTTGCGCCAATC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1120" stop="1107" score="-13.5435" pvalue="0.00327">
+<sequence>GATTGGCGCAAGTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1510" stop="1497" score="-13.7391" pvalue="0.00338">
+<sequence>TTTTCTCTACAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1497" stop="1510" score="-14.3478" pvalue="0.00377">
+<sequence>atttgtagagaaaa</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1691" stop="1704" score="-14.3478" pvalue="0.00377">
+<sequence>ATGAAGCACCACAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1704" stop="1691" score="-14.4783" pvalue="0.00386">
+<sequence>TTGTGGTGCTTCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1603" stop="1616" score="-15.5217" pvalue="0.00464">
+<sequence>TTTAGGCTACAAGG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1616" stop="1603" score="-16.0652" pvalue="0.0051">
+<sequence>CCTTGTAGCCTAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="617" stop="604" score="-17.1739" pvalue="0.00615">
+<sequence>TCCGGGCACGAACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="2000" stop="1987" score="-17.1957" pvalue="0.00617">
+<sequence>ACCCCGCGCCCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="604" stop="617" score="-17.4783" pvalue="0.00647">
+<sequence>ggttcgtgcccgga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1262" stop="1249" score="-17.8043" pvalue="0.00682">
+<sequence>AATTGACTTCTAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1987" stop="2000" score="-17.8043" pvalue="0.00682">
+<sequence>GAGGGGCGCGGGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="789" stop="776" score="-17.8478" pvalue="0.00687">
+<sequence>TATTCTCTCCCTCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="318" stop="305" score="-17.8696" pvalue="0.0069">
+<sequence>AAAGCACTCGTAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="494" stop="507" score="-17.8913" pvalue="0.00692">
+<sequence>TGAAGGTACCTTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="507" stop="494" score="-17.9565" pvalue="0.007">
+<sequence>TTAAGGTACCTTCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="776" stop="789" score="-18.087" pvalue="0.00715">
+<sequence>agaGGGAGAGAATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="832" stop="819" score="-18.1304" pvalue="0.0072">
+<sequence>TATTGTCAACCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="819" stop="832" score="-18.1957" pvalue="0.00728">
+<sequence>AATGGTTGACAATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="723" stop="736" score="-18.3261" pvalue="0.00743">
+<sequence>gagaggcccgcgta</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="736" stop="723" score="-18.3478" pvalue="0.00746">
+<sequence>TACGCGGGCCTCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1249" stop="1262" score="-18.3913" pvalue="0.00751">
+<sequence>TTTAGAAGTCAATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1563" stop="1550" score="-18.6304" pvalue="0.00781">
+<sequence>CATACACACCAAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1827" stop="1814" score="-18.9565" pvalue="0.00823">
+<sequence>GATAGGCGACCGGC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="305" stop="318" score="-19.0435" pvalue="0.00835">
+<sequence>ATTACGAGTGCTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1814" stop="1827" score="-19.1304" pvalue="0.00846">
+<sequence>GCCGGTCGCCTATC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1667" stop="1654" score="-19.2609" pvalue="0.00864">
+<sequence>TTCCGGCCTCGAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1331" stop="1318" score="-19.2826" pvalue="0.00867">
+<sequence>TTTGGGCAACTCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="907" stop="920" score="-19.6087" pvalue="0.00913">
+<sequence>aatccacaccaaga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1318" stop="1331" score="-19.6087" pvalue="0.00913">
+<sequence>AGGAGTTGCCCAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1654" stop="1667" score="-19.6739" pvalue="0.00923">
+<sequence>TTTCGAGGCCGGAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1398" stop="1385" score="-19.7609" pvalue="0.00935">
+<sequence>TATCAGCACCTCTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1550" stop="1563" score="-19.9565" pvalue="0.00965">
+<sequence>GTTTGGTGTGTATG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1668" stop="1655" score="-14.9783" pvalue="0.00422">
+<sequence>ATATGTCCCCGTAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1655" stop="1668" score="-15.0652" pvalue="0.00428">
+<sequence>atacggggacatat</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1379" stop="1366" score="-17" pvalue="0.00597">
+<sequence>TTTAGATTCCATAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1366" stop="1379" score="-17.8043" pvalue="0.00682">
+<sequence>atatggaatctaaa</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="257" stop="244" score="-18" pvalue="0.00705">
+<sequence>TAAAGGCCCTCTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="244" stop="257" score="-18.8043" pvalue="0.00803">
+<sequence>GAAGAGGGCCTTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="486" stop="473" score="-19.8043" pvalue="0.00942">
+<sequence>CAATGACTCTAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="320" stop="307" score="-3.65217" pvalue="0.000438">
+<sequence>ATGGGGCTCCACAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="307" stop="320" score="-4.23913" pvalue="0.0005">
+<sequence>TTGTGGAGCCCCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1553" stop="1540" score="-4.97826" pvalue="0.000589">
+<sequence>AAATGTCTCCAAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1540" stop="1553" score="-5.43478" pvalue="0.000651">
+<sequence>TTTTGGAGACATTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1493" stop="1506" score="-6.54348" pvalue="0.000826">
+<sequence>TTCAGACGCCTAAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1506" stop="1493" score="-6.82609" pvalue="0.000877">
+<sequence>CTTAGGCGTCTGAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1122" stop="1135" score="-8.13043" pvalue="0.00115">
+<sequence>TTAGGGTCCCAGAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1135" stop="1122" score="-8.54348" pvalue="0.00125">
+<sequence>TTCTGGGACCCTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1348" stop="1361" score="-10.6304" pvalue="0.00189">
+<sequence>GATTGACACCATAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1361" stop="1348" score="-10.913" pvalue="0.002">
+<sequence>ATATGGTGTCAATC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1167" stop="1154" score="-13.5652" pvalue="0.00328">
+<sequence>TATTGTCTCCCTCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1154" stop="1167" score="-13.7391" pvalue="0.00338">
+<sequence>TGAgggagacaata</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1134" stop="1121" score="-15.8043" pvalue="0.00487">
+<sequence>TCTGGGACCCTAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1121" stop="1134" score="-15.9783" pvalue="0.00502">
+<sequence>GTTAGGGTCCCAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="199" stop="186" score="-16.5435" pvalue="0.00553">
+<sequence>CTGAGACTCCAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="186" stop="199" score="-17.9348" pvalue="0.00697">
+<sequence>ATttggagtctcag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1567" stop="1554" score="-18.2174" pvalue="0.0073">
+<sequence>GTAAGGCTCTTTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1554" stop="1567" score="-18.4565" pvalue="0.00759">
+<sequence>AAAAAGAGCCTTAc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="638" stop="651" score="-18.5652" pvalue="0.00773">
+<sequence>CTCAGGTACCCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1445" stop="1458" score="-18.7609" pvalue="0.00798">
+<sequence>TTATAGCCAGCTAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1616" stop="1603" score="-18.7609" pvalue="0.00798">
+<sequence>TTTGGTCACTCAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1603" stop="1616" score="-18.8261" pvalue="0.00806">
+<sequence>TCTGAGTGACCAAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="651" stop="638" score="-19.1304" pvalue="0.00846">
+<sequence>AATGGGTACCTGAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1860" stop="1873" score="-19.1957" pvalue="0.00855">
+<sequence>TATTGTTTCCaatc</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1458" stop="1445" score="-19.5217" pvalue="0.00901">
+<sequence>TTAGCTGGCTATAA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1825" stop="1812" score="-19.6087" pvalue="0.00913">
+<sequence>TTTAGATTCCCAAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1873" stop="1860" score="-19.6522" pvalue="0.00919">
+<sequence>GATTGGAAACAATA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="129" stop="116" score="-20.087" pvalue="0.00985">
+<sequence>TTCTGTCCACTAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0470.3" name="E2F4">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1120" stop="1108" score="4.55102" pvalue="0.00037">
+<sequence>GATTGGCGCAAGT</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="2000" stop="1988" score="4.02041" pvalue="0.000431">
+<sequence>ACCCCGCGCCCCT</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="544" stop="532" score="3.20408" pvalue="0.000546">
+<sequence>TTCTAGCGCTTTT</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="1987" stop="1999" score="3.18367" pvalue="0.000549">
+<sequence>GAGGGGCGCGGGG</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="1107" stop="1119" score="3.06122" pvalue="0.000569">
+<sequence>AACTTGCGCCAAT</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="1810" stop="1798" score="0.816327" pvalue="0.00106">
+<sequence>AATCCCCGCCTTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1807" stop="1819" score="0.55102" pvalue="0.00113">
+<sequence>GATTCCCGCCGGT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1624" stop="1612" score="-0.265306" pvalue="0.0014">
+<sequence>AAGAGCCGCCTTG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1611" stop="1623" score="-1.02041" pvalue="0.00169">
+<sequence>ACAAGGCGGCTCT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="645" stop="633" score="-1.20408" pvalue="0.00177">
+<sequence>GCTCCGCGGCATG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1820" stop="1808" score="-1.2449" pvalue="0.00179">
+<sequence>GACCGGCGGGAAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1704" stop="1692" score="-1.26531" pvalue="0.0018">
+<sequence>TTGTGGTGCTTCA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="738" stop="726" score="-1.46939" pvalue="0.00189">
+<sequence>AGTACGCGGGCCT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1927" stop="1939" score="-1.4898" pvalue="0.0019">
+<sequence>GATTGGCTCTGTA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1797" stop="1809" score="-1.55102" pvalue="0.00193">
+<sequence>AAAAGGCGGGGAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="632" stop="644" score="-1.65306" pvalue="0.00197">
+<sequence>acatgccgcggag</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="807" stop="819" score="-1.73469" pvalue="0.00201">
+<sequence>TTTTGAAGCCATA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="531" stop="543" score="-2.67347" pvalue="0.00251">
+<sequence>TAAAAGCGCtaga</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1896" stop="1908" score="-2.77551" pvalue="0.00257">
+<sequence>GTGGGGCGGACTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="604" stop="616" score="-4.02041" pvalue="0.00339">
+<sequence>ggttcgtgcccgg</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1852" stop="1840" score="-4.18367" pvalue="0.00351">
+<sequence>GCGCTGCGCCTTC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="723" stop="735" score="-4.44898" pvalue="0.00372">
+<sequence>gagaggcccgcgt</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1868" stop="1880" score="-4.44898" pvalue="0.00372">
+<sequence>AGTCCGCACCCTC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="725" stop="737" score="-4.4898" pvalue="0.00375">
+<sequence>gaggcccgcgtac</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1910" stop="1922" score="-4.53061" pvalue="0.00379">
+<sequence>GTGCGGAGCGGGT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="558" stop="570" score="-4.59184" pvalue="0.00384">
+<sequence>tggtagcgcagtg</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1844" stop="1856" score="-4.63265" pvalue="0.00387">
+<sequence>GCGCAGCGCTCAC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1907" stop="1895" score="-4.69388" pvalue="0.00392">
+<sequence>AGTCCGCCCCACC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="682" stop="694" score="-4.91837" pvalue="0.00411">
+<sequence>gtccggagcctgt</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1905" stop="1917" score="-4.91837" pvalue="0.00411">
+<sequence>ACTTCGTGCGGAG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="617" stop="605" score="-4.93878" pvalue="0.00413">
+<sequence>TCCGGGCACGAAC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1691" stop="1703" score="-5" pvalue="0.00419">
+<sequence>ATGAAGCACCACA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1857" stop="1845" score="-5.10204" pvalue="0.00428">
+<sequence>CGTGAGCGCTGCG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1940" stop="1928" score="-5.34694" pvalue="0.0045">
+<sequence>CTACAGAGCCAAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1025" stop="1013" score="-5.38776" pvalue="0.00454">
+<sequence>ATATCCCTCCTTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="650" stop="638" score="-5.65306" pvalue="0.0048">
+<sequence>TAGCCGCTCCGCG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1839" stop="1851" score="-5.65306" pvalue="0.0048">
+<sequence>AGAAGGCGCAGCG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1894" stop="1906" score="-5.69388" pvalue="0.00484">
+<sequence>GGGTGGGGCGGAC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1969" stop="1957" score="-5.7551" pvalue="0.00491">
+<sequence>CTGCCCCGCCTGC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1956" stop="1968" score="-5.83673" pvalue="0.00499">
+<sequence>AGCAGGCGGGGCA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1561" stop="1573" score="-6.08163" pvalue="0.00525">
+<sequence>ATGTGGCGGAGGA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1398" stop="1386" score="-6.12245" pvalue="0.0053">
+<sequence>TATCAGCACCTCT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1825" stop="1837" score="-6.16327" pvalue="0.00534">
+<sequence>ATCAGCCGGCCCT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="736" stop="724" score="-6.38776" pvalue="0.00559">
+<sequence>TACGCGGGCCTCT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="169" stop="157" score="-6.40816" pvalue="0.00562">
+<sequence>CTCTGCCACCCAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="637" stop="649" score="-6.46939" pvalue="0.00569">
+<sequence>ccgcggagcggct</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="652" stop="640" score="-6.4898" pvalue="0.00571">
+<sequence>CCTAGCCGCTCCG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1923" stop="1911" score="-6.59184" pvalue="0.00583">
+<sequence>TACCCGCTCCGCA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1925" stop="1913" score="-6.63265" pvalue="0.00588">
+<sequence>TGTACCCGCTCCG</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="647" stop="659" score="-6.81633" pvalue="0.00611">
+<sequence>gctaggcccgtga</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1850" stop="1862" score="-7" pvalue="0.00634">
+<sequence>CGCTCACGCCCCG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1918" stop="1906" score="-7.02041" pvalue="0.00636">
+<sequence>GCTCCGCACGAAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1385" stop="1397" score="-7.08163" pvalue="0.00644">
+<sequence>AAGAGGTGCTGAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1222" stop="1234" score="-7.30612" pvalue="0.00674">
+<sequence>TTTTGGCTGAAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1881" stop="1869" score="-7.34694" pvalue="0.0068">
+<sequence>GGAGGGTGCGGAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="639" stop="651" score="-7.40816" pvalue="0.00688">
+<sequence>gcggagcggctag</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="156" stop="168" score="-7.67347" pvalue="0.00726">
+<sequence>AATGGGTGGCAGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="695" stop="683" score="-8.04082" pvalue="0.0078">
+<sequence>CACAGGCTCCGGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="488" stop="476" score="-8.28571" pvalue="0.00819">
+<sequence>AAGATGCCCCATT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1852" stop="1864" score="-8.28571" pvalue="0.00819">
+<sequence>CTCACGCCCCGTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="588" stop="576" score="-8.42857" pvalue="0.00842">
+<sequence>GGTAGGCGGACTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1614" stop="1626" score="-8.53061" pvalue="0.00859">
+<sequence>AGGCGGCTCTTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1909" stop="1897" score="-8.53061" pvalue="0.00859">
+<sequence>GAAGTCCGCCCCA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1941" stop="1953" score="-8.59184" pvalue="0.00869">
+<sequence>TCTCTCCGCCCAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="703" stop="691" score="-8.7551" pvalue="0.00897">
+<sequence>TTGCGGAGCACAG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1838" stop="1826" score="-8.95918" pvalue="0.00933">
+<sequence>GAGGGCCGGCTGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1065" stop="1053" score="-9.06122" pvalue="0.00952">
+<sequence>AAAAGGAGCACTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1912" stop="1924" score="-9.08163" pvalue="0.00955">
+<sequence>GCGGAGCGGGTAC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1755" stop="1767" score="-9.30612" pvalue="0.00997">
+<sequence>AGTCGGCCGGACT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1969" stop="1981" score="1.55102" pvalue="0.000867">
+<sequence>tggtggcgcagtg</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="135" stop="147" score="-2.89796" pvalue="0.00264">
+<sequence>GAATGCCTCCATT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="148" stop="136" score="-2.97959" pvalue="0.00269">
+<sequence>AAATGGAGGCATT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="257" stop="245" score="-4.04082" pvalue="0.0034">
+<sequence>TAAAGGCCCTCTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1982" stop="1970" score="-4.95918" pvalue="0.00415">
+<sequence>CCACTGCGCCACC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1217" stop="1229" score="-5.44898" pvalue="0.0046">
+<sequence>atgtggcacatat</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1143" stop="1155" score="-5.73469" pvalue="0.00489">
+<sequence>ttgcagctctatt</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1618" stop="1606" score="-7.93878" pvalue="0.00765">
+<sequence>CTATCCCACCCCT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1126" stop="1138" score="-7.97959" pvalue="0.00771">
+<sequence>atgtaccgcaatg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1640" stop="1628" score="-8.04082" pvalue="0.0078">
+<sequence>ATCTCCCTCCCTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1186" stop="1174" score="-8.06122" pvalue="0.00784">
+<sequence>CTTAGGCTGCTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1605" stop="1617" score="-8.10204" pvalue="0.0079">
+<sequence>gaggggtgggata</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1230" stop="1218" score="-8.20408" pvalue="0.00806">
+<sequence>TATATGTGCCACA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1566" stop="1554" score="-8.28571" pvalue="0.00819">
+<sequence>ATGCGGCTGCTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="244" stop="256" score="-8.5102" pvalue="0.00856">
+<sequence>GAAGAGGGCCTTT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1141" stop="1153" score="-9.02041" pvalue="0.00944">
+<sequence>cattgcagctcta</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1582" stop="1594" score="-9.14286" pvalue="0.00967">
+<sequence>gctcggtgctttg</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="307" stop="319" score="6.06122" pvalue="0.000236">
+<sequence>TTGTGGAGCCCCA</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="320" stop="308" score="4.04082" pvalue="0.000429">
+<sequence>ATGGGGCTCCACA</sequence>
+<mem:qvalue>0.965</mem:qvalue>
+</matched-element>
+<matched-element start="309" stop="321" score="-1.53061" pvalue="0.00192">
+<sequence>GTGGAGCCCCATT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1493" stop="1505" score="-2.02041" pvalue="0.00215">
+<sequence>TTCAGACGCCTAA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="545" stop="557" score="-4.20408" pvalue="0.00353">
+<sequence>ACTAGACGCTCTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1567" stop="1555" score="-4.28571" pvalue="0.00359">
+<sequence>GTAAGGCTCTTTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1249" stop="1237" score="-4.40816" pvalue="0.00369">
+<sequence>ATGTGGCTGGCTC</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="888" stop="876" score="-4.55102" pvalue="0.0038">
+<sequence>TATTCCCTCCCCA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="875" stop="887" score="-5.59184" pvalue="0.00474">
+<sequence>GTGGGGAGGGAAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1237" stop="1225" score="-5.71429" pvalue="0.00487">
+<sequence>CTTTCCCCCGCTT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="449" stop="437" score="-5.81633" pvalue="0.00497">
+<sequence>AGGTGGCTGGAAA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="322" stop="310" score="-5.91837" pvalue="0.00508">
+<sequence>GAATGGGGCTCCA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1348" stop="1360" score="-6.02041" pvalue="0.00519">
+<sequence>GATTGACACCATA</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="1235" stop="1223" score="-6.2449" pvalue="0.00543">
+<sequence>TTCCCCCGCTTAT</sequence>
+<mem:qvalue>0.998</mem:qvalue>
+</matched-element>
+<matched-element start="436" stop="448" score="-6.73469" pvalue="0.00601">
+<sequence>CTTTCCAGCCACC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="525" stop="513" score="-7.2449" pvalue="0.00666">
+<sequence>CCTTGGCACTGGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="502" stop="490" score="-7.38776" pvalue="0.00685">
+<sequence>AACTGCCTCCCTG</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="240" stop="252" score="-7.69388" pvalue="0.00729">
+<sequence>TTGAAGAGCTCAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1245" stop="1233" score="-7.71429" pvalue="0.00731">
+<sequence>GGCTGGCTCTTTC</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1904" stop="1916" score="-7.7551" pvalue="0.00737">
+<sequence>GTTAAGTGCTAAT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1554" stop="1566" score="-8.12245" pvalue="0.00793">
+<sequence>AAAAAGAGCCTTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1135" stop="1123" score="-8.77551" pvalue="0.00901">
+<sequence>TTCTGGGACCCTA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1222" stop="1234" score="-8.79592" pvalue="0.00904">
+<sequence>AATAAGCGGGGGA</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+<matched-element start="1270" stop="1258" score="-9.22449" pvalue="0.00982">
+<sequence>ATTTCGCTGTAGT</sequence>
+<mem:qvalue>1</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0471.3" name="E2F6">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1816" stop="1809" score="16.479" pvalue="4.38e-06">
+<sequence>GGCGGGAA</sequence>
+<mem:qvalue>0.0514</mem:qvalue>
+</matched-element>
+<matched-element start="1801" stop="1808" score="13.5378" pvalue="9.68e-06">
+<sequence>GGCGGGGA</sequence>
+<mem:qvalue>0.0568</mem:qvalue>
+</matched-element>
+<matched-element start="1660" stop="1667" score="10.6471" pvalue="7.77e-05">
+<sequence>GGCCGGAA</sequence>
+<mem:qvalue>0.125</mem:qvalue>
+</matched-element>
+<matched-element start="1960" stop="1967" score="10.2521" pvalue="9.96e-05">
+<sequence>GGCGGGGC</sequence>
+<mem:qvalue>0.125</mem:qvalue>
+</matched-element>
+<matched-element start="1016" stop="1023" score="7.89076" pvalue="0.000284">
+<sequence>ggagggat</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1859" stop="1852" score="7.63025" pvalue="0.000317">
+<sequence>GGCGTGAG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1731" stop="1724" score="7.54622" pvalue="0.000353">
+<sequence>GGTGGGGG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1759" stop="1766" score="7.36134" pvalue="0.000375">
+<sequence>GGCCGGAC</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="776" stop="783" score="6.82353" pvalue="0.000462">
+<sequence>agaGGGAG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1683" stop="1690" score="6.82353" pvalue="0.000462">
+<sequence>AGAGGGAG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="545" stop="552" score="6.7479" pvalue="0.000477">
+<sequence>ggaggggc</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1728" stop="1721" score="6.65546" pvalue="0.000526">
+<sequence>GGGGGGGG</sequence>
+<mem:qvalue>0.213</mem:qvalue>
+</matched-element>
+<matched-element start="1950" stop="1943" score="6.33613" pvalue="0.000585">
+<sequence>GGCGGAGA</sequence>
+<mem:qvalue>0.215</mem:qvalue>
+</matched-element>
+<matched-element start="1895" stop="1902" score="5.89076" pvalue="0.00075">
+<sequence>GGTGGGGC</sequence>
+<mem:qvalue>0.245</mem:qvalue>
+</matched-element>
+<matched-element start="1991" stop="1998" score="5.70588" pvalue="0.00083">
+<sequence>GGCGCGGG</sequence>
+<mem:qvalue>0.253</mem:qvalue>
+</matched-element>
+<matched-element start="780" stop="787" score="5.68908" pvalue="0.000842">
+<sequence>GGAGAGAA</sequence>
+<mem:qvalue>0.253</mem:qvalue>
+</matched-element>
+<matched-element start="1635" stop="1642" score="5.43697" pvalue="0.000899">
+<sequence>GGCTGGAT</sequence>
+<mem:qvalue>0.264</mem:qvalue>
+</matched-element>
+<matched-element start="160" stop="167" score="5.2437" pvalue="0.000998">
+<sequence>GGTGGCAG</sequence>
+<mem:qvalue>0.277</mem:qvalue>
+</matched-element>
+<matched-element start="1916" stop="1923" score="5.18487" pvalue="0.00101">
+<sequence>AGCGGGTA</sequence>
+<mem:qvalue>0.277</mem:qvalue>
+</matched-element>
+<matched-element start="1676" stop="1669" score="4.98319" pvalue="0.00109">
+<sequence>GTAGGGAA</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="613" stop="606" score="4.84874" pvalue="0.00115">
+<sequence>GGCACGAA</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="1565" stop="1572" score="4.70588" pvalue="0.00121">
+<sequence>GGCGGAGG</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="734" stop="727" score="4.58824" pvalue="0.00129">
+<sequence>CGCGGGCC</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="1881" stop="1874" score="4.57143" pvalue="0.0013">
+<sequence>GGAGGGTG</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="591" stop="598" score="4.31092" pvalue="0.00148">
+<sequence>tgcaggaa</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="1953" stop="1960" score="4.17647" pvalue="0.00154">
+<sequence>GGCAGCAG</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="1661" stop="1668" score="4.03361" pvalue="0.00162">
+<sequence>GCCGGAAA</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="1993" stop="2000" score="3.77311" pvalue="0.00184">
+<sequence>CGCGGGGT</sequence>
+<mem:qvalue>0.328</mem:qvalue>
+</matched-element>
+<matched-element start="1951" stop="1944" score="3.76471" pvalue="0.00186">
+<sequence>GGGCGGAG</sequence>
+<mem:qvalue>0.328</mem:qvalue>
+</matched-element>
+<matched-element start="1677" stop="1670" score="3.7479" pvalue="0.00188">
+<sequence>GGTAGGGA</sequence>
+<mem:qvalue>0.328</mem:qvalue>
+</matched-element>
+<matched-element start="1226" stop="1233" score="3.31933" pvalue="0.00213">
+<sequence>GGCTGAAA</sequence>
+<mem:qvalue>0.343</mem:qvalue>
+</matched-element>
+<matched-element start="720" stop="727" score="3.20168" pvalue="0.00227">
+<sequence>ggtgagag</sequence>
+<mem:qvalue>0.349</mem:qvalue>
+</matched-element>
+<matched-element start="1727" stop="1720" score="3.20168" pvalue="0.00227">
+<sequence>GGGGGGGT</sequence>
+<mem:qvalue>0.349</mem:qvalue>
+</matched-element>
+<matched-element start="560" stop="553" score="3.05042" pvalue="0.00238">
+<sequence>CCAGGGAA</sequence>
+<mem:qvalue>0.351</mem:qvalue>
+</matched-element>
+<matched-element start="1737" stop="1730" score="3.02521" pvalue="0.00244">
+<sequence>AGTGGGGG</sequence>
+<mem:qvalue>0.351</mem:qvalue>
+</matched-element>
+<matched-element start="1877" stop="1870" score="2.97479" pvalue="0.00245">
+<sequence>GGTGCGGA</sequence>
+<mem:qvalue>0.351</mem:qvalue>
+</matched-element>
+<matched-element start="1864" stop="1857" score="2.63025" pvalue="0.00276">
+<sequence>GACGGGGC</sequence>
+<mem:qvalue>0.36</mem:qvalue>
+</matched-element>
+<matched-element start="1865" stop="1858" score="2.57143" pvalue="0.00279">
+<sequence>GGACGGGG</sequence>
+<mem:qvalue>0.36</mem:qvalue>
+</matched-element>
+<matched-element start="1947" stop="1940" score="2.40336" pvalue="0.00302">
+<sequence>GGAGAGAC</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="1914" stop="1921" score="2.20168" pvalue="0.00325">
+<sequence>GGAGCGGG</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1899" stop="1906" score="2.10924" pvalue="0.00336">
+<sequence>GGGCGGAC</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="636" stop="643" score="2.09244" pvalue="0.00338">
+<sequence>gccgcgga</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1898" stop="1905" score="2.08403" pvalue="0.00339">
+<sequence>GGGGCGGA</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1986" stop="1993" score="2.06723" pvalue="0.00341">
+<sequence>CGAGGGGC</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1961" stop="1968" score="2.05882" pvalue="0.00344">
+<sequence>GCGGGGCA</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="231" stop="224" score="1.95798" pvalue="0.00355">
+<sequence>GGTGTGGA</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="916" stop="909" score="1.95798" pvalue="0.00355">
+<sequence>GGTGTGGA</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1987" stop="1980" score="1.65546" pvalue="0.00387">
+<sequence>CGCGGAGA</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1835" stop="1828" score="1.63866" pvalue="0.00391">
+<sequence>GGCCGGCT</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="641" stop="634" score="1.47059" pvalue="0.00416">
+<sequence>CGCGGCAT</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1116" stop="1109" score="1.44538" pvalue="0.00424">
+<sequence>GGCGCAAG</sequence>
+<mem:qvalue>0.398</mem:qvalue>
+</matched-element>
+<matched-element start="541" stop="548" score="1.39496" pvalue="0.00433">
+<sequence>agaaggag</sequence>
+<mem:qvalue>0.4</mem:qvalue>
+</matched-element>
+<matched-element start="159" stop="166" score="1.34454" pvalue="0.00439">
+<sequence>GGGTGGCA</sequence>
+<mem:qvalue>0.403</mem:qvalue>
+</matched-element>
+<matched-element start="1568" stop="1575" score="1.20168" pvalue="0.00465">
+<sequence>GGAGGAGG</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1615" stop="1622" score="1.17647" pvalue="0.00467">
+<sequence>GGCGGCTC</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1726" stop="1719" score="1.16807" pvalue="0.0047">
+<sequence>GGGGGGTC</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="588" stop="581" score="1.13445" pvalue="0.00472">
+<sequence>GGTAGGCG</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="682" stop="689" score="1.02521" pvalue="0.00491">
+<sequence>gtccggag</sequence>
+<mem:qvalue>0.412</mem:qvalue>
+</matched-element>
+<matched-element start="1956" stop="1963" score="0.97479" pvalue="0.00501">
+<sequence>AGCAGGCG</sequence>
+<mem:qvalue>0.418</mem:qvalue>
+</matched-element>
+<matched-element start="163" stop="170" score="0.907563" pvalue="0.00511">
+<sequence>GGCAGAGA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1802" stop="1809" score="0.89916" pvalue="0.00513">
+<sequence>GCGGGGAT</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1305" stop="1298" score="0.815126" pvalue="0.00533">
+<sequence>GGATCGAA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="43" stop="50" score="0.756303" pvalue="0.00541">
+<sequence>acctggaa</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1586" stop="1593" score="0.739496" pvalue="0.00545">
+<sequence>GGTGGTCA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1732" stop="1725" score="0.697479" pvalue="0.00554">
+<sequence>GGGTGGGG</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1894" stop="1901" score="0.697479" pvalue="0.00554">
+<sequence>GGGTGGGG</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="617" stop="610" score="0.571429" pvalue="0.00577">
+<sequence>TCCGGGCA</sequence>
+<mem:qvalue>0.424</mem:qvalue>
+</matched-element>
+<matched-element start="641" stop="648" score="0.546218" pvalue="0.00583">
+<sequence>ggagcggc</sequence>
+<mem:qvalue>0.424</mem:qvalue>
+</matched-element>
+<matched-element start="592" stop="599" score="0.529412" pvalue="0.00585">
+<sequence>gcaggaaa</sequence>
+<mem:qvalue>0.424</mem:qvalue>
+</matched-element>
+<matched-element start="174" stop="181" score="0.344538" pvalue="0.00625">
+<sequence>GGAAGAAA</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="611" stop="618" score="0.319328" pvalue="0.00631">
+<sequence>gcccggat</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="280" stop="287" score="0.310924" pvalue="0.00634">
+<sequence>AGTGAGAA</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="634" stop="627" score="0.294118" pvalue="0.00639">
+<sequence>TGTGGGAT</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="584" stop="577" score="0.268908" pvalue="0.00647">
+<sequence>GGCGGACT</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="1900" stop="1907" score="0.268908" pvalue="0.00647">
+<sequence>GGCGGACT</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="1914" stop="1907" score="0.168067" pvalue="0.00663">
+<sequence>CGCACGAA</sequence>
+<mem:qvalue>0.435</mem:qvalue>
+</matched-element>
+<matched-element start="1741" stop="1748" score="0.142857" pvalue="0.00671">
+<sequence>GGCCTGAC</sequence>
+<mem:qvalue>0.435</mem:qvalue>
+</matched-element>
+<matched-element start="643" stop="650" score="-0.0588235" pvalue="0.00719">
+<sequence>agcggcta</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1984" stop="1991" score="-0.0588235" pvalue="0.00719">
+<sequence>CGCGAGGG</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="48" stop="55" score="-0.0756303" pvalue="0.00729">
+<sequence>gaaaggaa</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1729" stop="1722" score="-0.0840336" pvalue="0.0073">
+<sequence>TGGGGGGG</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="1633" stop="1626" score="-0.184874" pvalue="0.00749">
+<sequence>GCTAGGAG</sequence>
+<mem:qvalue>0.451</mem:qvalue>
+</matched-element>
+<matched-element start="1962" stop="1969" score="-0.327731" pvalue="0.00781">
+<sequence>CGGGGCAG</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="669" stop="676" score="-0.336134" pvalue="0.00782">
+<sequence>gctgggcc</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="926" stop="933" score="-0.512605" pvalue="0.00837">
+<sequence>ggtagaaa</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1567" stop="1574" score="-0.512605" pvalue="0.00837">
+<sequence>CGGAGGAG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1989" stop="1996" score="-0.529412" pvalue="0.0084">
+<sequence>GGGGCGCG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="706" stop="713" score="-0.537815" pvalue="0.00843">
+<sequence>ggagaggc</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1733" stop="1726" score="-0.563025" pvalue="0.00847">
+<sequence>GGGGTGGG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1893" stop="1900" score="-0.563025" pvalue="0.00847">
+<sequence>GGGGTGGG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1870" stop="1863" score="-0.588235" pvalue="0.00862">
+<sequence>ACTGGGGA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="708" stop="715" score="-0.714286" pvalue="0.009">
+<sequence>agaggcca</sequence>
+<mem:qvalue>0.466</mem:qvalue>
+</matched-element>
+<matched-element start="702" stop="709" score="-0.798319" pvalue="0.00933">
+<sequence>aaagggag</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="1734" stop="1727" score="-0.798319" pvalue="0.00933">
+<sequence>GGGGGTGG</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="680" stop="673" score="-0.840336" pvalue="0.00943">
+<sequence>CGCAGGCC</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="1662" stop="1655" score="-0.92437" pvalue="0.0097">
+<sequence>GCCTCGAA</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+<matched-element start="618" stop="625" score="-0.932773" pvalue="0.00979">
+<sequence>tccaggaa</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+<matched-element start="1955" stop="1948" score="-0.94958" pvalue="0.00982">
+<sequence>GCCTGGGC</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+<matched-element start="1417" stop="1410" score="-0.966387" pvalue="0.0099">
+<sequence>GCCAGGTA</sequence>
+<mem:qvalue>0.48</mem:qvalue>
+</matched-element>
+<matched-element start="1839" stop="1832" score="-0.97479" pvalue="0.00994">
+<sequence>TGAGGGCC</sequence>
+<mem:qvalue>0.48</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1627" stop="1634" score="11.3445" pvalue="5.14e-05">
+<sequence>ggagggag</sequence>
+<mem:qvalue>0.121</mem:qvalue>
+</matched-element>
+<matched-element start="1631" stop="1638" score="11.3445" pvalue="5.14e-05">
+<sequence>ggagggag</sequence>
+<mem:qvalue>0.121</mem:qvalue>
+</matched-element>
+<matched-element start="1623" stop="1630" score="10.4874" pvalue="8.93e-05">
+<sequence>ggtgggag</sequence>
+<mem:qvalue>0.125</mem:qvalue>
+</matched-element>
+<matched-element start="1421" stop="1428" score="8.85714" pvalue="0.000195">
+<sequence>gacgggaa</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1644" stop="1651" score="8.45378" pvalue="0.000231">
+<sequence>agagggaa</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1470" stop="1477" score="8.40336" pvalue="0.000234">
+<sequence>ggaggggg</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1549" stop="1556" score="7.59664" pvalue="0.000329">
+<sequence>agtgggaa</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1999" stop="1992" score="7.12605" pvalue="0.000407">
+<sequence>GGCAGGCA</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1609" stop="1616" score="7.03361" pvalue="0.000415">
+<sequence>ggtgggat</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1472" stop="1479" score="6.70588" pvalue="0.000505">
+<sequence>agggggaa</sequence>
+<mem:qvalue>0.212</mem:qvalue>
+</matched-element>
+<matched-element start="913" stop="920" score="5.79832" pvalue="0.000787">
+<sequence>GGGAGGAA</sequence>
+<mem:qvalue>0.25</mem:qvalue>
+</matched-element>
+<matched-element start="134" stop="127" score="4.98319" pvalue="0.00109">
+<sequence>GTAGGGAA</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="1619" stop="1626" score="4.57143" pvalue="0.0013">
+<sequence>ggagggtg</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="968" stop="975" score="3.42857" pvalue="0.00206">
+<sequence>GACAGGAA</sequence>
+<mem:qvalue>0.343</mem:qvalue>
+</matched-element>
+<matched-element start="1971" stop="1964" score="3.05042" pvalue="0.00238">
+<sequence>CCAGGGAA</sequence>
+<mem:qvalue>0.351</mem:qvalue>
+</matched-element>
+<matched-element start="1626" stop="1633" score="2.85714" pvalue="0.00259">
+<sequence>gggaggga</sequence>
+<mem:qvalue>0.352</mem:qvalue>
+</matched-element>
+<matched-element start="1630" stop="1637" score="2.85714" pvalue="0.00259">
+<sequence>gggaggga</sequence>
+<mem:qvalue>0.352</mem:qvalue>
+</matched-element>
+<matched-element start="144" stop="137" score="2.64706" pvalue="0.00275">
+<sequence>GGAGGCAT</sequence>
+<mem:qvalue>0.36</mem:qvalue>
+</matched-element>
+<matched-element start="1083" stop="1076" score="2.51261" pvalue="0.00286">
+<sequence>AGTGGGAT</sequence>
+<mem:qvalue>0.362</mem:qvalue>
+</matched-element>
+<matched-element start="1473" stop="1480" score="2.39496" pvalue="0.00302">
+<sequence>gggggaag</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="262" stop="269" score="2.35294" pvalue="0.00307">
+<sequence>ACTGGGAA</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="1608" stop="1615" score="2.32773" pvalue="0.0031">
+<sequence>gggtggga</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="1622" stop="1629" score="2.32773" pvalue="0.0031">
+<sequence>gggtggga</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="999" stop="1006" score="2.11765" pvalue="0.00335">
+<sequence>tacggGAA</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="1290" stop="1297" score="1.93277" pvalue="0.00356">
+<sequence>ggatggat</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="647" stop="640" score="1.57983" pvalue="0.00402">
+<sequence>AGAGGCAG</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1570" stop="1577" score="1.57983" pvalue="0.00402">
+<sequence>acagggag</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="935" stop="928" score="1.47899" pvalue="0.00413">
+<sequence>CGTTGGAA</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1413" stop="1420" score="1.46218" pvalue="0.00418">
+<sequence>aggggcaa</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="246" stop="253" score="1.2437" pvalue="0.00453">
+<sequence>AGAGGGCC</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1314" stop="1321" score="1.23529" pvalue="0.00458">
+<sequence>agagtgaa</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1469" stop="1476" score="1.22689" pvalue="0.00459">
+<sequence>gggagggg</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1507" stop="1514" score="0.890756" pvalue="0.00515">
+<sequence>ggcatgga</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1998" stop="1991" score="0.857143" pvalue="0.0052">
+<sequence>GCAGGCAG</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="101" stop="108" score="0.773109" pvalue="0.00538">
+<sequence>GGAAGGTA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1150" stop="1143" score="0.756303" pvalue="0.00541">
+<sequence>AGCTGCAA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1602" stop="1595" score="0.739496" pvalue="0.00545">
+<sequence>GGTGGTCA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="914" stop="921" score="0.689076" pvalue="0.00555">
+<sequence>GGAGGAAT</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1173" stop="1180" score="0.672269" pvalue="0.00563">
+<sequence>ggaagcag</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1553" stop="1560" score="0.672269" pvalue="0.00563">
+<sequence>ggaagcag</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1471" stop="1478" score="0.663866" pvalue="0.00565">
+<sequence>gaggggga</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1970" stop="1977" score="0.647059" pvalue="0.00568">
+<sequence>ggtggcgc</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1416" stop="1423" score="0.478992" pvalue="0.00598">
+<sequence>ggcaagac</sequence>
+<mem:qvalue>0.431</mem:qvalue>
+</matched-element>
+<matched-element start="1604" stop="1611" score="0.428571" pvalue="0.00608">
+<sequence>agaggggt</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="888" stop="895" score="0.310924" pvalue="0.00634">
+<sequence>AGtgagaa</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="527" stop="534" score="0.302521" pvalue="0.00636">
+<sequence>CTAGGGAA</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="934" stop="941" score="0.235294" pvalue="0.00655">
+<sequence>CGTGGAAA</sequence>
+<mem:qvalue>0.435</mem:qvalue>
+</matched-element>
+<matched-element start="1163" stop="1170" score="0.142857" pvalue="0.00671">
+<sequence>gacaggac</sequence>
+<mem:qvalue>0.435</mem:qvalue>
+</matched-element>
+<matched-element start="423" stop="416" score="0.0168067" pvalue="0.007">
+<sequence>GGCTTGAC</sequence>
+<mem:qvalue>0.44</mem:qvalue>
+</matched-element>
+<matched-element start="1466" stop="1473" score="-0.168067" pvalue="0.00743">
+<sequence>acggggag</sequence>
+<mem:qvalue>0.45</mem:qvalue>
+</matched-element>
+<matched-element start="1420" stop="1427" score="-0.319328" pvalue="0.00778">
+<sequence>agacggga</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="886" stop="893" score="-0.394958" pvalue="0.00798">
+<sequence>AGAGtgag</sequence>
+<mem:qvalue>0.457</mem:qvalue>
+</matched-element>
+<matched-element start="20" stop="27" score="-0.512605" pvalue="0.00837">
+<sequence>GGTAGAAA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1607" stop="1614" score="-0.563025" pvalue="0.00847">
+<sequence>ggggtggg</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="105" stop="112" score="-0.596639" pvalue="0.00865">
+<sequence>GGTAAGAA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1468" stop="1475" score="-0.630252" pvalue="0.00876">
+<sequence>ggggaggg</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="624" stop="631" score="-0.672269" pvalue="0.0089">
+<sequence>AGCAGAAA</sequence>
+<mem:qvalue>0.465</mem:qvalue>
+</matched-element>
+<matched-element start="1700" stop="1707" score="-0.672269" pvalue="0.0089">
+<sequence>agcagaaa</sequence>
+<mem:qvalue>0.465</mem:qvalue>
+</matched-element>
+<matched-element start="414" stop="407" score="-0.689076" pvalue="0.00896">
+<sequence>AGCATGAA</sequence>
+<mem:qvalue>0.466</mem:qvalue>
+</matched-element>
+<matched-element start="1465" stop="1472" score="-0.823529" pvalue="0.0094">
+<sequence>tacgggga</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="1656" stop="1663" score="-0.823529" pvalue="0.0094">
+<sequence>tacgggga</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="135" stop="128" score="-0.932773" pvalue="0.00979">
+<sequence>CGTAGGGA</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+<matched-element start="71" stop="78" score="-0.983193" pvalue="0.00997">
+<sequence>TGAGTGAA</sequence>
+<mem:qvalue>0.48</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="879" stop="886" score="12.9748" pvalue="1.95e-05">
+<sequence>GGAGGGAA</sequence>
+<mem:qvalue>0.0765</mem:qvalue>
+</matched-element>
+<matched-element start="445" stop="438" score="10.521" pvalue="8.49e-05">
+<sequence>GGCTGGAA</sequence>
+<mem:qvalue>0.125</mem:qvalue>
+</matched-element>
+<matched-element start="212" stop="219" score="10.0336" pvalue="0.000107">
+<sequence>ggagggga</sequence>
+<mem:qvalue>0.125</mem:qvalue>
+</matched-element>
+<matched-element start="356" stop="363" score="7.38655" pvalue="0.000372">
+<sequence>AGCGGGGG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1226" stop="1233" score="7.38655" pvalue="0.000372">
+<sequence>AGCGGGGG</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="852" stop="845" score="7.01681" pvalue="0.000426">
+<sequence>GGATGGAA</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="657" stop="650" score="6.87395" pvalue="0.000451">
+<sequence>GCTGGGAA</sequence>
+<mem:qvalue>0.207</mem:qvalue>
+</matched-element>
+<matched-element start="1228" stop="1235" score="6.54622" pvalue="0.000547">
+<sequence>CGGGGGAA</sequence>
+<mem:qvalue>0.213</mem:qvalue>
+</matched-element>
+<matched-element start="1712" stop="1719" score="6.47899" pvalue="0.000561">
+<sequence>GGCAGGGG</sequence>
+<mem:qvalue>0.213</mem:qvalue>
+</matched-element>
+<matched-element start="489" stop="496" score="6.10084" pvalue="0.000663">
+<sequence>GCAGGGAG</sequence>
+<mem:qvalue>0.229</mem:qvalue>
+</matched-element>
+<matched-element start="493" stop="500" score="6.10084" pvalue="0.000663">
+<sequence>GGAGGCAG</sequence>
+<mem:qvalue>0.229</mem:qvalue>
+</matched-element>
+<matched-element start="581" stop="574" score="5.91597" pvalue="0.000743">
+<sequence>GGAAGGAG</sequence>
+<mem:qvalue>0.245</mem:qvalue>
+</matched-element>
+<matched-element start="585" stop="578" score="5.26891" pvalue="0.000989">
+<sequence>GGGTGGAA</sequence>
+<mem:qvalue>0.277</mem:qvalue>
+</matched-element>
+<matched-element start="874" stop="881" score="4.65546" pvalue="0.00126">
+<sequence>AGTGGGGA</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="1154" stop="1161" score="4.60504" pvalue="0.00128">
+<sequence>TGAgggag</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="217" stop="224" score="4.57143" pvalue="0.0013">
+<sequence>ggagggtg</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="577" stop="570" score="4.57143" pvalue="0.0013">
+<sequence>GGAGGGTG</sequence>
+<mem:qvalue>0.283</mem:qvalue>
+</matched-element>
+<matched-element start="432" stop="425" score="4.2605" pvalue="0.0015">
+<sequence>GGAAGGAC</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="1812" stop="1819" score="4.12605" pvalue="0.00158">
+<sequence>gTTGGGAA</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="365" stop="372" score="4.09244" pvalue="0.00159">
+<sequence>GGTGGGGT</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="202" stop="209" score="4.05882" pvalue="0.00161">
+<sequence>ggagagag</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="1229" stop="1236" score="4.02521" pvalue="0.00163">
+<sequence>GGGGGAAA</sequence>
+<mem:qvalue>0.308</mem:qvalue>
+</matched-element>
+<matched-element start="638" stop="631" score="3.94118" pvalue="0.0017">
+<sequence>GGGGAGAA</sequence>
+<mem:qvalue>0.317</mem:qvalue>
+</matched-element>
+<matched-element start="932" stop="939" score="3.89076" pvalue="0.00173">
+<sequence>GGAGGtag</sequence>
+<mem:qvalue>0.317</mem:qvalue>
+</matched-element>
+<matched-element start="1133" stop="1140" score="3.72269" pvalue="0.0019">
+<sequence>GAAGGGAG</sequence>
+<mem:qvalue>0.328</mem:qvalue>
+</matched-element>
+<matched-element start="488" stop="495" score="3.58824" pvalue="0.00199">
+<sequence>AGCAGGGA</sequence>
+<mem:qvalue>0.338</mem:qvalue>
+</matched-element>
+<matched-element start="1878" stop="1871" score="3.36975" pvalue="0.0021">
+<sequence>AGAGGGAT</sequence>
+<mem:qvalue>0.343</mem:qvalue>
+</matched-element>
+<matched-element start="641" stop="634" score="3.29412" pvalue="0.00216">
+<sequence>TGAGGGGA</sequence>
+<mem:qvalue>0.343</mem:qvalue>
+</matched-element>
+<matched-element start="584" stop="577" score="3.28571" pvalue="0.00216">
+<sequence>GGTGGAAG</sequence>
+<mem:qvalue>0.343</mem:qvalue>
+</matched-element>
+<matched-element start="1713" stop="1720" score="3.15966" pvalue="0.00229">
+<sequence>GCAGGGGG</sequence>
+<mem:qvalue>0.349</mem:qvalue>
+</matched-element>
+<matched-element start="1227" stop="1234" score="3.04202" pvalue="0.00239">
+<sequence>GCGGGGGA</sequence>
+<mem:qvalue>0.351</mem:qvalue>
+</matched-element>
+<matched-element start="878" stop="885" score="2.85714" pvalue="0.00259">
+<sequence>GGGAGGGA</sequence>
+<mem:qvalue>0.352</mem:qvalue>
+</matched-element>
+<matched-element start="1884" stop="1877" score="2.85714" pvalue="0.00259">
+<sequence>TGGGGGAG</sequence>
+<mem:qvalue>0.352</mem:qvalue>
+</matched-element>
+<matched-element start="524" stop="531" score="2.83193" pvalue="0.00261">
+<sequence>GGAGGAGA</sequence>
+<mem:qvalue>0.352</mem:qvalue>
+</matched-element>
+<matched-element start="1096" stop="1103" score="2.62185" pvalue="0.00277">
+<sequence>AGACGGAA</sequence>
+<mem:qvalue>0.36</mem:qvalue>
+</matched-element>
+<matched-element start="436" stop="429" score="2.52941" pvalue="0.00283">
+<sequence>GTCTGGAA</sequence>
+<mem:qvalue>0.361</mem:qvalue>
+</matched-element>
+<matched-element start="1882" stop="1875" score="2.31092" pvalue="0.00312">
+<sequence>GGGGAGAG</sequence>
+<mem:qvalue>0.371</mem:qvalue>
+</matched-element>
+<matched-element start="213" stop="220" score="1.97479" pvalue="0.00353">
+<sequence>gaggggag</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="640" stop="633" score="1.97479" pvalue="0.00353">
+<sequence>GAGGGGAG</sequence>
+<mem:qvalue>0.376</mem:qvalue>
+</matched-element>
+<matched-element start="492" stop="499" score="1.87395" pvalue="0.00362">
+<sequence>GGGAGGCA</sequence>
+<mem:qvalue>0.379</mem:qvalue>
+</matched-element>
+<matched-element start="875" stop="882" score="1.60504" pvalue="0.00399">
+<sequence>GTGGGGAG</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1965" stop="1972" score="1.59664" pvalue="0.004">
+<sequence>GGAGGTCA</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1887" stop="1880" score="1.58824" pvalue="0.00401">
+<sequence>GGTTGGGG</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1245" stop="1238" score="1.51261" pvalue="0.00411">
+<sequence>GGCTGGCT</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="1310" stop="1303" score="1.47899" pvalue="0.00413">
+<sequence>CGTTGGAA</sequence>
+<mem:qvalue>0.396</mem:qvalue>
+</matched-element>
+<matched-element start="198" stop="205" score="1.39496" pvalue="0.00433">
+<sequence>agaaggag</sequence>
+<mem:qvalue>0.4</mem:qvalue>
+</matched-element>
+<matched-element start="466" stop="459" score="1.16807" pvalue="0.0047">
+<sequence>AGAGAGAA</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1880" stop="1873" score="1.11765" pvalue="0.00476">
+<sequence>GGAGAGGG</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="1883" stop="1876" score="1.08403" pvalue="0.00479">
+<sequence>GGGGGAGA</sequence>
+<mem:qvalue>0.407</mem:qvalue>
+</matched-element>
+<matched-element start="586" stop="579" score="1.06723" pvalue="0.00482">
+<sequence>GGGGTGGA</sequence>
+<mem:qvalue>0.408</mem:qvalue>
+</matched-element>
+<matched-element start="658" stop="651" score="0.840336" pvalue="0.00523">
+<sequence>TGCTGGGA</sequence>
+<mem:qvalue>0.42</mem:qvalue>
+</matched-element>
+<matched-element start="1158" stop="1165" score="0.445378" pvalue="0.00605">
+<sequence>ggagacaa</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="253" stop="260" score="0.378151" pvalue="0.00619">
+<sequence>GGCTGAGA</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="209" stop="216" score="0.344538" pvalue="0.00625">
+<sequence>ggtggagg</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="856" stop="849" score="0.268908" pvalue="0.00647">
+<sequence>GAAGGGAT</sequence>
+<mem:qvalue>0.432</mem:qvalue>
+</matched-element>
+<matched-element start="1379" stop="1386" score="0.142857" pvalue="0.00671">
+<sequence>GGATGCAG</sequence>
+<mem:qvalue>0.435</mem:qvalue>
+</matched-element>
+<matched-element start="1199" stop="1192" score="0.134454" pvalue="0.00675">
+<sequence>TCTGGGAA</sequence>
+<mem:qvalue>0.436</mem:qvalue>
+</matched-element>
+<matched-element start="362" stop="369" score="0.092437" pvalue="0.00687">
+<sequence>GGTGGTGG</sequence>
+<mem:qvalue>0.438</mem:qvalue>
+</matched-element>
+<matched-element start="857" stop="850" score="0.0840336" pvalue="0.0069">
+<sequence>AGAAGGGA</sequence>
+<mem:qvalue>0.438</mem:qvalue>
+</matched-element>
+<matched-element start="1132" stop="1139" score="0.0840336" pvalue="0.0069">
+<sequence>AGAAGGGA</sequence>
+<mem:qvalue>0.438</mem:qvalue>
+</matched-element>
+<matched-element start="1097" stop="1104" score="0.0252101" pvalue="0.00698">
+<sequence>GACGGAAG</sequence>
+<mem:qvalue>0.44</mem:qvalue>
+</matched-element>
+<matched-element start="461" stop="454" score="-0.0756303" pvalue="0.00729">
+<sequence>GAAAGGAA</sequence>
+<mem:qvalue>0.447</mem:qvalue>
+</matched-element>
+<matched-element start="122" stop="129" score="-0.142857" pvalue="0.00737">
+<sequence>ggacagaa</sequence>
+<mem:qvalue>0.449</mem:qvalue>
+</matched-element>
+<matched-element start="290" stop="283" score="-0.201681" pvalue="0.00753">
+<sequence>GGATTGAA</sequence>
+<mem:qvalue>0.451</mem:qvalue>
+</matched-element>
+<matched-element start="1976" stop="1983" score="-0.252101" pvalue="0.00765">
+<sequence>GGCTCGGG</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="444" stop="437" score="-0.327731" pvalue="0.00781">
+<sequence>GCTGGAAA</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="1357" stop="1350" score="-0.344538" pvalue="0.00787">
+<sequence>GGTGTCAA</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="523" stop="530" score="-0.352941" pvalue="0.00788">
+<sequence>AGGAGGAG</sequence>
+<mem:qvalue>0.456</mem:qvalue>
+</matched-element>
+<matched-element start="888" stop="895" score="-0.394958" pvalue="0.00798">
+<sequence>ATTGggaa</sequence>
+<mem:qvalue>0.457</mem:qvalue>
+</matched-element>
+<matched-element start="1886" stop="1879" score="-0.445378" pvalue="0.00816">
+<sequence>GTTGGGGG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="219" stop="226" score="-0.512605" pvalue="0.00837">
+<sequence>agggtgaA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1135" stop="1142" score="-0.579832" pvalue="0.00856">
+<sequence>AGGGAGAA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1983" stop="1990" score="-0.596639" pvalue="0.00865">
+<sequence>GGTAAGAA</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="215" stop="222" score="-0.630252" pvalue="0.00876">
+<sequence>ggggaggg</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="877" stop="884" score="-0.630252" pvalue="0.00876">
+<sequence>GGGGAGGG</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1716" stop="1723" score="-0.630252" pvalue="0.00876">
+<sequence>GGGGGGTT</sequence>
+<mem:qvalue>0.461</mem:qvalue>
+</matched-element>
+<matched-element start="1568" stop="1575" score="-0.756303" pvalue="0.00917">
+<sequence>agcaagaa</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="359" stop="366" score="-0.798319" pvalue="0.00933">
+<sequence>GGGGGTGG</sequence>
+<mem:qvalue>0.473</mem:qvalue>
+</matched-element>
+<matched-element start="208" stop="215" score="-0.882353" pvalue="0.00956">
+<sequence>aggtggag</sequence>
+<mem:qvalue>0.478</mem:qvalue>
+</matched-element>
+<matched-element start="1980" stop="1987" score="-0.907563" pvalue="0.00962">
+<sequence>CGGGGTAA</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+<matched-element start="561" stop="554" score="-0.94958" pvalue="0.00982">
+<sequence>GGCGAAGA</sequence>
+<mem:qvalue>0.479</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+<pattern accession="MA0865.3" name="E2F8">
+<scanned-sequence accession="BottlenoseDolphin_parent" name="BottlenoseDolphin_parent">
+<matched-element start="1809" stop="1817" score="13.3279" pvalue="1.83e-05">
+<sequence>TTCCCGCCG</sequence>
+<mem:qvalue>0.218</mem:qvalue>
+</matched-element>
+<matched-element start="1808" stop="1800" score="10.6393" pvalue="8.48e-05">
+<sequence>TCCCCGCCT</sequence>
+<mem:qvalue>0.287</mem:qvalue>
+</matched-element>
+<matched-element start="1998" stop="1990" score="8.7541" pvalue="0.000233">
+<sequence>CCCGCGCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1923" stop="1915" score="8.57377" pvalue="0.000265">
+<sequence>TACCCGCTC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1967" stop="1959" score="7.67213" pvalue="0.000385">
+<sequence>GCCCCGCCT</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="2000" stop="1992" score="7.5082" pvalue="0.000414">
+<sequence>ACCCCGCGC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1118" stop="1110" score="6.7541" pvalue="0.000596">
+<sequence>TTGGCGCAA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="643" stop="635" score="6.67213" pvalue="0.000618">
+<sequence>TCCGCGGCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1572" stop="1564" score="6.37705" pvalue="0.000695">
+<sequence>CCTCCGCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1109" stop="1117" score="6.31148" pvalue="0.00072">
+<sequence>CTTGCGCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1874" stop="1882" score="6.13115" pvalue="0.000768">
+<sequence>CACCCTCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1721" stop="1729" score="5.91803" pvalue="0.00086">
+<sequence>cccccccca</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="634" stop="642" score="5.88525" pvalue="0.000873">
+<sequence>atgccgcgg</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1980" stop="1988" score="5.77049" pvalue="0.000921">
+<sequence>TCTCCGCGA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="650" stop="642" score="5.37705" pvalue="0.0011">
+<sequence>TAGCCGCTC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1852" stop="1860" score="5.08197" pvalue="0.00122">
+<sequence>CTCACGCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1916" stop="1908" score="5" pvalue="0.00126">
+<sequence>TCCGCACGA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="783" stop="775" score="4.85246" pvalue="0.00132">
+<sequence>CTCCCTCTA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="727" stop="735" score="4.81967" pvalue="0.00134">
+<sequence>ggcccgcgt</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1724" stop="1732" score="4.78689" pvalue="0.00135">
+<sequence>cccccaccc</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1905" stop="1897" score="4.78689" pvalue="0.00135">
+<sequence>TCCGCCCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="672" stop="664" score="4.68852" pvalue="0.00141">
+<sequence>CAGCAGCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1667" stop="1659" score="4.62295" pvalue="0.00145">
+<sequence>TTCCGGCCT</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1622" stop="1614" score="4.52459" pvalue="0.00151">
+<sequence>GAGCCGCCT</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1730" stop="1738" score="4.44262" pvalue="0.00156">
+<sequence>cccccacta</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1943" stop="1951" score="4.42623" pvalue="0.00157">
+<sequence>TCTCCGCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="606" stop="614" score="4.06557" pvalue="0.00183">
+<sequence>ttcgtgccc</sequence>
+<mem:qvalue>0.475</mem:qvalue>
+</matched-element>
+<matched-element start="1642" stop="1634" score="4.06557" pvalue="0.00183">
+<sequence>ATCCAGCCT</sequence>
+<mem:qvalue>0.475</mem:qvalue>
+</matched-element>
+<matched-element start="1870" stop="1878" score="3.65574" pvalue="0.00216">
+<sequence>TCCGCACCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="167" stop="159" score="3.59016" pvalue="0.0022">
+<sequence>CTGCCACCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1233" stop="1225" score="3.44262" pvalue="0.0023">
+<sequence>TTTCAGCCA</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1302" stop="1310" score="3.44262" pvalue="0.0023">
+<sequence>ATCCAGCAA</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1902" stop="1894" score="2.7541" pvalue="0.00299">
+<sequence>GCCCCACCC</sequence>
+<mem:qvalue>0.589</mem:qvalue>
+</matched-element>
+<matched-element start="1766" stop="1758" score="2.34426" pvalue="0.0035">
+<sequence>GTCCGGCCG</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1023" stop="1015" score="2.31148" pvalue="0.00356">
+<sequence>ATCCCTCCT</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="736" stop="728" score="2.29508" pvalue="0.00357">
+<sequence>TACGCGGGC</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1593" stop="1585" score="2.2459" pvalue="0.00362">
+<sequence>TGACCACCA</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1907" stop="1915" score="2.09836" pvalue="0.0038">
+<sequence>TTCGTGCGG</sequence>
+<mem:qvalue>0.626</mem:qvalue>
+</matched-element>
+<matched-element start="1589" stop="1581" score="1.77049" pvalue="0.0042">
+<sequence>CACCAGCTC</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1827" stop="1835" score="1.77049" pvalue="0.0042">
+<sequence>CAGCCGGCC</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="533" stop="541" score="1.63934" pvalue="0.00438">
+<sequence>AAAGCGCta</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="651" stop="659" score="1.39344" pvalue="0.00479">
+<sequence>ggcccgtga</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="562" stop="554" score="1.37705" pvalue="0.00483">
+<sequence>TACCAGGGA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="542" stop="534" score="1.36066" pvalue="0.00485">
+<sequence>CTAGCGCTT</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1857" stop="1865" score="1.36066" pvalue="0.00485">
+<sequence>GCCCCGTCC</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1720" stop="1728" score="1.2623" pvalue="0.00504">
+<sequence>acccccccc</sequence>
+<mem:qvalue>0.638</mem:qvalue>
+</matched-element>
+<matched-element start="1410" stop="1418" score="1.16393" pvalue="0.00522">
+<sequence>TACCTGGCA</sequence>
+<mem:qvalue>0.647</mem:qvalue>
+</matched-element>
+<matched-element start="1298" stop="1306" score="1.08197" pvalue="0.00539">
+<sequence>TTCGATCCA</sequence>
+<mem:qvalue>0.648</mem:qvalue>
+</matched-element>
+<matched-element start="1719" stop="1727" score="1.04918" pvalue="0.00546">
+<sequence>gaccccccc</sequence>
+<mem:qvalue>0.65</mem:qvalue>
+</matched-element>
+<matched-element start="1818" stop="1810" score="1" pvalue="0.00557">
+<sequence>CCGGCGGGA</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="1561" stop="1553" score="0.918033" pvalue="0.00572">
+<sequence>TACACACCA</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="1960" stop="1952" score="0.885246" pvalue="0.00577">
+<sequence>CTGCTGCCT</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="909" stop="917" score="0.868852" pvalue="0.00581">
+<sequence>tccacacca</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="1727" stop="1735" score="0.868852" pvalue="0.00581">
+<sequence>ccaccccca</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="1690" stop="1682" score="0.852459" pvalue="0.00584">
+<sequence>CTCCCTCTT</sequence>
+<mem:qvalue>0.655</mem:qvalue>
+</matched-element>
+<matched-element start="1921" stop="1913" score="0.704918" pvalue="0.00613">
+<sequence>CCCGCTCCG</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1854" stop="1862" score="0.590164" pvalue="0.00636">
+<sequence>CACGCCCCG</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1668" stop="1660" score="0.52459" pvalue="0.00649">
+<sequence>TTTCCGGCC</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1907" stop="1899" score="0.409836" pvalue="0.00671">
+<sequence>AGTCCGCCC</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="598" stop="590" score="0.393443" pvalue="0.00675">
+<sequence>TTCCTGCAT</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1969" stop="1961" score="0.295082" pvalue="0.00693">
+<sequence>CTGCCCCGC</sequence>
+<mem:qvalue>0.689</mem:qvalue>
+</matched-element>
+<matched-element start="1989" stop="1997" score="0.245902" pvalue="0.00704">
+<sequence>GGGGCGCGG</sequence>
+<mem:qvalue>0.689</mem:qvalue>
+</matched-element>
+<matched-element start="552" stop="544" score="0.0491803" pvalue="0.00747">
+<sequence>GCCCCTCCT</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1664" stop="1656" score="0.0327869" pvalue="0.00752">
+<sequence>CGGCCTCGA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="618" stop="610" score="0.0163934" pvalue="0.00755">
+<sequence>ATCCGGGCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1655" stop="1663" score="-0.0819672" pvalue="0.0078">
+<sequence>TTCGAGGCC</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1944" stop="1952" score="-0.0983607" pvalue="0.00784">
+<sequence>CTCCGCCCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1948" stop="1956" score="-0.0983607" pvalue="0.00784">
+<sequence>GCCCAGGCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="809" stop="817" score="-0.163934" pvalue="0.00798">
+<sequence>TTGAAGCCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1989" stop="1981" score="-0.196721" pvalue="0.00808">
+<sequence>CTCGCGGAG</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1638" stop="1630" score="-0.229508" pvalue="0.00816">
+<sequence>AGCCTGCTA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="695" stop="703" score="-0.278689" pvalue="0.00831">
+<sequence>gctccgcaa</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1828" stop="1836" score="-0.278689" pvalue="0.00831">
+<sequence>AGCCGGCCC</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="170" stop="162" score="-0.311475" pvalue="0.00841">
+<sequence>TCTCTGCCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1675" stop="1683" score="-0.311475" pvalue="0.00841">
+<sequence>ACCCCTCAA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="166" stop="158" score="-0.327869" pvalue="0.00845">
+<sequence>TGCCACCCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="658" stop="650" score="-0.327869" pvalue="0.00845">
+<sequence>CACGGGCCT</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1855" stop="1847" score="-0.327869" pvalue="0.00845">
+<sequence>TGAGCGCTG</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1993" stop="1985" score="-0.377049" pvalue="0.0086">
+<sequence>GCCCCTCGC</sequence>
+<mem:qvalue>0.694</mem:qvalue>
+</matched-element>
+<matched-element start="615" stop="607" score="-0.442623" pvalue="0.00877">
+<sequence>CGGGCACGA</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="645" stop="637" score="-0.508197" pvalue="0.00897">
+<sequence>GCTCCGCGG</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="1674" stop="1682" score="-0.52459" pvalue="0.00902">
+<sequence>TACCCCTCA</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="569" stop="561" score="-0.688525" pvalue="0.00955">
+<sequence>ACTGCGCTA</sequence>
+<mem:qvalue>0.712</mem:qvalue>
+</matched-element>
+<matched-element start="577" stop="585" score="-0.704918" pvalue="0.00958">
+<sequence>agtccgcct</sequence>
+<mem:qvalue>0.712</mem:qvalue>
+</matched-element>
+<matched-element start="627" stop="635" score="-0.721311" pvalue="0.00964">
+<sequence>atcccacat</sequence>
+<mem:qvalue>0.712</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG2" name="BottlenoseDolphin_RG2">
+<matched-element start="1556" stop="1548" score="7.37705" pvalue="0.000444">
+<sequence>TTCCCACTA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1630" stop="1622" score="6.78689" pvalue="0.000585">
+<sequence>CTCCCACCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1428" stop="1420" score="5.21311" pvalue="0.00117">
+<sequence>TTCCCGTCT</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1634" stop="1626" score="5.19672" pvalue="0.00118">
+<sequence>CTCCCTCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1638" stop="1630" score="5.19672" pvalue="0.00118">
+<sequence>CTCCCTCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1616" stop="1608" score="5.01639" pvalue="0.00126">
+<sequence>ATCCCACCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1076" stop="1084" score="4.67213" pvalue="0.00142">
+<sequence>atcccacta</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1006" stop="998" score="4.59016" pvalue="0.00148">
+<sequence>TTCCCGTAA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1128" stop="1136" score="4" pvalue="0.0019">
+<sequence>gtaccgcaa</sequence>
+<mem:qvalue>0.481</mem:qvalue>
+</matched-element>
+<matched-element start="1626" stop="1618" score="3.2459" pvalue="0.00248">
+<sequence>CACCCTCCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1477" stop="1469" score="3.19672" pvalue="0.00252">
+<sequence>CCCCCTCCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="137" stop="145" score="3.11475" pvalue="0.0026">
+<sequence>ATGCCTCCA</sequence>
+<mem:qvalue>0.524</mem:qvalue>
+</matched-element>
+<matched-element start="1479" stop="1471" score="2.7377" pvalue="0.00302">
+<sequence>TTCCCCCTC</sequence>
+<mem:qvalue>0.589</mem:qvalue>
+</matched-element>
+<matched-element start="1980" stop="1972" score="2.54098" pvalue="0.00326">
+<sequence>ACTGCGCCA</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1977" stop="1969" score="2.44262" pvalue="0.00338">
+<sequence>GCGCCACCA</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1420" stop="1412" score="2.42623" pvalue="0.00341">
+<sequence>TTGCCCCTA</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1992" stop="2000" score="2.39344" pvalue="0.00345">
+<sequence>tgcctgccg</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="1558" stop="1566" score="1.93443" pvalue="0.00402">
+<sequence>cagccgcat</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1651" stop="1643" score="1.78689" pvalue="0.00418">
+<sequence>TTCCCTCTT</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="640" stop="648" score="1.65574" pvalue="0.00436">
+<sequence>CTGCCTCTA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="975" stop="967" score="1.59016" pvalue="0.00444">
+<sequence>TTCCTGTCA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1143" stop="1151" score="1.45902" pvalue="0.00467">
+<sequence>ttgcagctc</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1068" stop="1076" score="1.44262" pvalue="0.00469">
+<sequence>acccagcaa</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="920" stop="912" score="1.22951" pvalue="0.00509">
+<sequence>TTCCTCCCA</sequence>
+<mem:qvalue>0.638</mem:qvalue>
+</matched-element>
+<matched-element start="1611" stop="1603" score="1.08197" pvalue="0.00539">
+<sequence>ACCCCTCTA</sequence>
+<mem:qvalue>0.648</mem:qvalue>
+</matched-element>
+<matched-element start="1971" stop="1979" score="0.47541" pvalue="0.00658">
+<sequence>gtggcgcag</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1297" stop="1289" score="0.442623" pvalue="0.00665">
+<sequence>ATCCATCCA</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1973" stop="1965" score="0.442623" pvalue="0.00665">
+<sequence>CACCAGGGA</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="1067" stop="1075" score="-0.213115" pvalue="0.00812">
+<sequence>gacccagca</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1555" stop="1563" score="-0.393443" pvalue="0.00864">
+<sequence>aagcagccg</sequence>
+<mem:qvalue>0.694</mem:qvalue>
+</matched-element>
+<matched-element start="108" stop="100" score="-0.557377" pvalue="0.00914">
+<sequence>TACCTTCCA</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="128" stop="136" score="-0.557377" pvalue="0.00914">
+<sequence>TCCCTACGA</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="377" stop="369" score="-0.639344" pvalue="0.00938">
+<sequence>GTACCACTA</sequence>
+<mem:qvalue>0.711</mem:qvalue>
+</matched-element>
+<matched-element start="1514" stop="1506" score="-0.721311" pvalue="0.00964">
+<sequence>TCCATGCCA</sequence>
+<mem:qvalue>0.712</mem:qvalue>
+</matched-element>
+<matched-element start="1633" stop="1625" score="-0.770492" pvalue="0.00976">
+<sequence>TCCCTCCCA</sequence>
+<mem:qvalue>0.717</mem:qvalue>
+</matched-element>
+<matched-element start="928" stop="936" score="-0.803279" pvalue="0.00986">
+<sequence>TTCCAACGT</sequence>
+<mem:qvalue>0.72</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<scanned-sequence accession="BottlenoseDolphin_RG1" name="BottlenoseDolphin_RG1">
+<matched-element start="438" stop="446" score="10.7705" pvalue="7.58e-05">
+<sequence>TTCCAGCCA</sequence>
+<mem:qvalue>0.287</mem:qvalue>
+</matched-element>
+<matched-element start="363" stop="355" score="10.4754" pvalue="9.66e-05">
+<sequence>CCCCCGCTA</sequence>
+<mem:qvalue>0.287</mem:qvalue>
+</matched-element>
+<matched-element start="219" stop="211" score="7.01639" pvalue="0.000541">
+<sequence>TCCCCTCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1233" stop="1225" score="6.47541" pvalue="0.00067">
+<sequence>CCCCCGCTT</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="886" stop="878" score="6.13115" pvalue="0.000768">
+<sequence>TTCCCTCCC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="372" stop="364" score="5.90164" pvalue="0.000866">
+<sequence>ACCCCACCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1238" stop="1246" score="4.7541" pvalue="0.00137">
+<sequence>AGCCAGCCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="650" stop="658" score="4.70492" pvalue="0.0014">
+<sequence>TTCCCAGCA</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="1235" stop="1227" score="4.42623" pvalue="0.00157">
+<sequence>TTCCCCCGC</sequence>
+<mem:qvalue>0.434</mem:qvalue>
+</matched-element>
+<matched-element start="651" stop="659" score="4.14754" pvalue="0.00177">
+<sequence>TCCCAGCAA</sequence>
+<mem:qvalue>0.475</mem:qvalue>
+</matched-element>
+<matched-element start="1877" stop="1885" score="3.29508" pvalue="0.00243">
+<sequence>ctcccccaa</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="224" stop="216" score="3.2459" pvalue="0.00248">
+<sequence>CACCCTCCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1259" stop="1267" score="3.2459" pvalue="0.00248">
+<sequence>CTACAGCGA</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1303" stop="1311" score="3.19672" pvalue="0.00252">
+<sequence>TTCCAACga</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1719" stop="1711" score="3.19672" pvalue="0.00252">
+<sequence>CCCCTGCCC</sequence>
+<mem:qvalue>0.517</mem:qvalue>
+</matched-element>
+<matched-element start="1987" stop="1979" score="2.2623" pvalue="0.0036">
+<sequence>TTACCCCGA</sequence>
+<mem:qvalue>0.616</mem:qvalue>
+</matched-element>
+<matched-element start="570" stop="578" score="2.13115" pvalue="0.00376">
+<sequence>CACCCTCCT</sequence>
+<mem:qvalue>0.626</mem:qvalue>
+</matched-element>
+<matched-element start="881" stop="873" score="2.06557" pvalue="0.00384">
+<sequence>TCCCCACTG</sequence>
+<mem:qvalue>0.626</mem:qvalue>
+</matched-element>
+<matched-element start="500" stop="492" score="2" pvalue="0.00394">
+<sequence>CTGCCTCCC</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1983" stop="1975" score="1.77049" pvalue="0.0042">
+<sequence>CCCGAGCCT</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="365" stop="357" score="1.54098" pvalue="0.00452">
+<sequence>CACCCCCGC</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="1449" stop="1457" score="1.52459" pvalue="0.00454">
+<sequence>AGCCAGCTA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="967" stop="975" score="1.45902" pvalue="0.00467">
+<sequence>cagcagCTA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="260" stop="252" score="1.44262" pvalue="0.00469">
+<sequence>TCTCAGCCA</sequence>
+<mem:qvalue>0.627</mem:qvalue>
+</matched-element>
+<matched-element start="582" stop="590" score="1.27869" pvalue="0.00501">
+<sequence>ACCCCACAA</sequence>
+<mem:qvalue>0.638</mem:qvalue>
+</matched-element>
+<matched-element start="1564" stop="1572" score="1.09836" pvalue="0.00534">
+<sequence>TTAcagcaa</sequence>
+<mem:qvalue>0.648</mem:qvalue>
+</matched-element>
+<matched-element start="441" stop="449" score="0.52459" pvalue="0.00649">
+<sequence>CAGCCACCT</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="633" stop="641" score="0.491803" pvalue="0.00655">
+<sequence>CTCCCCTCA</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="495" stop="487" score="0.47541" pvalue="0.00658">
+<sequence>TCCCTGCTG</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="574" stop="582" score="0.459016" pvalue="0.00662">
+<sequence>CTCCTTCCA</sequence>
+<mem:qvalue>0.68</mem:qvalue>
+</matched-element>
+<matched-element start="845" stop="853" score="0.262295" pvalue="0.007">
+<sequence>TTCCATCCC</sequence>
+<mem:qvalue>0.689</mem:qvalue>
+</matched-element>
+<matched-element start="1723" stop="1715" score="0.196721" pvalue="0.00712">
+<sequence>AACCCCCCT</sequence>
+<mem:qvalue>0.689</mem:qvalue>
+</matched-element>
+<matched-element start="1871" stop="1879" score="0.196721" pvalue="0.00712">
+<sequence>atccctctc</sequence>
+<mem:qvalue>0.689</mem:qvalue>
+</matched-element>
+<matched-element start="578" stop="586" score="0.0983607" pvalue="0.00736">
+<sequence>TTCCACCCC</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1696" stop="1704" score="0.0327869" pvalue="0.00752">
+<sequence>TACCCACAT</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="404" stop="396" score="-0.196721" pvalue="0.00808">
+<sequence>TCCCAGTGA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="369" stop="361" score="-0.262295" pvalue="0.00826">
+<sequence>CCACCACCC</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1350" stop="1358" score="-0.327869" pvalue="0.00845">
+<sequence>TTGACACCA</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="309" stop="317" score="-0.344262" pvalue="0.00849">
+<sequence>GTGGAGCCC</sequence>
+<mem:qvalue>0.692</mem:qvalue>
+</matched-element>
+<matched-element start="1876" stop="1884" score="-0.47541" pvalue="0.00887">
+<sequence>tctccccca</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="577" stop="585" score="-0.540984" pvalue="0.00907">
+<sequence>CTTCCACCC</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+<matched-element start="1161" stop="1153" score="-0.540984" pvalue="0.00907">
+<sequence>CTCCCTCAT</sequence>
+<mem:qvalue>0.697</mem:qvalue>
+</matched-element>
+</scanned-sequence>
+<mem:has-qvalues>yes</mem:has-qvalues>
+</pattern>
+</cis-element-search>

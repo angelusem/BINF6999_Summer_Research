@@ -1,0 +1,12 @@
+bowhead|Bowhead_parent
+blue|BlueWhale_parent
+NArwhale|NARightWhale_parent
+humpback|HumpbackWhale_parent
+grey|GrayWhale_parent
+minke|MinkeWhale_parent
+beluga|BelugaWhale_parent
+narwhal|Narwhal_parent
+bottlenose|BottlenosDolphin_parent
+orca|Orca_parent
+spermW|SpermWhale_parent
+pygmyspermW|PygmySpermWhale_parent

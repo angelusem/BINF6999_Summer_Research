@@ -1,0 +1,13 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+4	a5/42f553	6380	fastcat (2)	COMPLETED	0	2026-12-07 17:10:40.798	2m 53s	1s	76.2%	23.6 MB	227.2 MB	235.8 KB	92 KB
+1	7b/a0edcf	6389	pipeline:getParams	COMPLETED	0	2026-12-07 17:10:40.831	2m 53s	32ms	49.0%	0	0	58.1 KB	1.8 KB
+3	93/9841e9	6544	fastcat (1)	COMPLETED	0	2026-12-07 17:13:34.109	4.1s	1.7s	73.6%	30.4 MB	227.2 MB	500.1 KB	363.3 KB
+5	1d/6a5962	6577	pipeline:subsetReads (1)	COMPLETED	0	2026-12-07 17:13:35.159	7.7s	4.9s	100.8%	73.9 MB	801.3 MB	11.4 MB	8.9 MB
+6	74/85c910	6631	pipeline:subsetReads (2)	COMPLETED	0	2026-12-07 17:13:38.344	6.3s	4.7s	98.8%	74 MB	801.3 MB	13.3 MB	9.1 MB
+7	0f/8b3026	6679	pipeline:porechop (1)	COMPLETED	0	2026-12-07 17:13:42.954	3.4s	2s	142.4%	101.9 MB	551 MB	1.8 MB	1.3 MB
+8	74/0911e3	6742	pipeline:porechop (2)	COMPLETED	0	2026-12-07 17:13:46.365	6.2s	4.9s	174.4%	106 MB	555.2 MB	2.1 MB	1.6 MB
+9	40/8f4633	6791	pipeline:deNovoPipeline_asm:miniasm (1)	COMPLETED	0	2026-12-07 17:13:52.647	435ms	232ms	67.9%	6.4 MB	14.3 MB	209.6 KB	57.1 KB
+10	ec/3f43a4	6964	pipeline:deNovoPipeline_asm:miniasm (2)	COMPLETED	0	2026-12-07 17:13:53.114	644ms	526ms	245.8%	14.8 MB	398.4 MB	289 KB	928 B
+11	28/a34019	7162	pipeline:deNovoPipeline_spoa:spoa (1)	FAILED	2	2026-12-07 17:13:53.792	2.7s	2.7s	-	-	-	-	-
+2	26/0d3efe	6403	pipeline:getVersions	ABORTED	-	2026-12-07 17:10:40.852	-	-	-	-	-	-	-
+12	17/3427a2	7337	pipeline:deNovoPipeline_spoa:spoa (2)	ABORTED	-	2026-12-07 17:13:56.549	-	-	-	-	-	-	-

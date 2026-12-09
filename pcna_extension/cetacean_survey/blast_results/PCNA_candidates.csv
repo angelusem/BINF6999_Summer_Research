@@ -1,0 +1,17 @@
+species,assembly,screening_category,candidate_id,qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+bowhead,LOCAL,strict,bowhead_candidate1,Bowhead_parent,scaffold_3416,98.092,786,15,0,1,786,106805,106020,0.0,1352,786,100,minus,786,100.000000
+blue,GCF_009873245.2,strict,blue_candidate1,BlueWhale_parent,ref|NC_045791.1|,97.837,786,17,0,1,786,111915313,111914528,0.0,1342,786,100,minus,786,100.000000
+NArwhale,GCF_028564815.1,strict,NArwhale_candidate1,NARightWhale_parent,ref|NC_083716.1|,97.710,786,18,0,1,786,239261337,239260552,0.0,1337,786,100,minus,786,100.000000
+humpback,GCA_041834305.1,strict,humpback_candidate1,HumpbackWhale_parent,gb|CM085700.1|,97.328,786,21,0,1,786,1713952,1714737,0.0,1324,786,100,plus,786,100.000000
+grey,GCF_028021215.1,strict,grey_candidate1,GrayWhale_parent,ref|NC_090828.1|,97.964,786,16,0,1,786,1678781,1679566,0.0,1346,786,100,plus,786,100.000000
+minke,GCF_949987535.1,strict,minke_candidate1,MinkeWhale_parent,ref|NC_080071.1|,98.346,786,13,0,1,786,93530147,93529362,0.0,1360,786,100,minus,786,100.000000
+beluga,GCF_059928025.1,strict,beluga_candidate1,BelugaWhale_parent,ref|NC_143133.1|,99.109,786,6,1,1,786,94263531,94262747,0.0,1383,786,100,minus,785,100.000000
+beluga,GCF_059928025.1,strict,beluga_candidate2,BelugaWhale_parent,ref|NC_143136.1|,96.438,786,28,0,1,786,1845594,1846379,0.0,1292,786,100,plus,786,100.000000
+narwhal,GCA_005190385.4,strict,narwhal_candidate1,Narwhal_parent,gb|CM143180.1|,98.473,786,9,3,1,786,95429311,95428529,0.0,1353,786,100,minus,783,100.000000
+narwhal,GCA_005190385.4,strict,narwhal_candidate2,Narwhal_parent,gb|CM143182.1|,96.310,786,29,0,1,786,1488428,1489213,0.0,1287,786,100,plus,786,100.000000
+bottlenose,GCF_011762595.2,strict,bottlenose_candidate1,BottlenosDolphin_parent,ref|NC_047038.1|,98.473,786,11,1,1,786,95023002,95022218,0.0,1361,786,100,minus,785,100.000000
+bottlenose,GCF_011762595.2,nearfull,bottlenose_candidate2,BottlenosDolphin_parent,ref|NC_047040.1|,93.503,785,43,1,2,786,1533062,1533838,0.0,1189,786,99,plus,777,99.872774
+orca,GCF_937001465.1,strict,orca_candidate1,Orca_parent,ref|NC_064562.1|,98.855,786,8,1,1,786,45018773,45019557,0.0,1374,786,100,plus,785,100.000000
+orca,GCF_937001465.1,strict,orca_candidate2,Orca_parent,ref|NC_064565.1|,94.962,794,32,1,1,786,119243140,119242347,0.0,1255,786,100,minus,794,100.000000
+spermW,GCF_002837175.3,strict,spermW_candidate1,SpermWhale_parent,ref|NC_041215.1|,97.201,786,22,0,1,786,137471759,137470974,0.0,1319,786,100,minus,786,100.000000
+pygmyspermW,GCF_026419965.1,strict,pygmyspermW_candidate1,PygmySpermWhale_parent,ref|NC_081311.1|,95.802,786,33,0,1,786,200504265,200503480,0.0,1269,786,100,minus,786,100.000000

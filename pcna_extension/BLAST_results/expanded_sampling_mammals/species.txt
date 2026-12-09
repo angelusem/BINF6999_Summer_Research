@@ -1,0 +1,12 @@
+human|Homo sapiens
+mouse|Mus musculus
+rat|Rattus norvegicus
+dog|Canis lupus familiaris
+cat|Felis catus
+cow|Bos taurus
+bison|Bison bison
+horse|Equus caballus
+pig|Sus scrofa
+camel|Camelus dromedarius
+africanelephant|Loxodonta africana
+asianelephant|Elephas maximus

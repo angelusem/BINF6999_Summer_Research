@@ -52,3 +52,26 @@ __pycache__/
 # -------------------------
 amp_seq_validation/ampseq_NARwhale.botdolphin/refseq_rightwhale_bottlenose_rerun_20260713_135131/reference_genomes/
 amp_seq_validation/ampseq_NARwhale.botdolphin/20260708_amplicon_connor_bryant.zip
+
+# Standardized PCNA genome survey
+pcna_extension/cetacean_survey/genomes/
+pcna_extension/cetacean_survey/blastdb/
+pcna_extension/cetacean_survey/annotations/
+
+# Generated indexes and temporary files
+*.fai
+*.ckp.gz
+*.tmp
+!pcna_extension/cetacean_survey/logs/*.log
+
+# Raw sequencing read links
+pcna_extension/cetacean_survey/read_validation/bottlenose/reads/
+pcna_extension/cetacean_survey/read_validation/cDNA_validation/reads/
+
+# Nextflow temporary workflow files
+pcna_extension/cetacean_survey/read_validation/bottlenose/work/
+.nextflow/
+.nextflow.log*
+
+# External transcriptome symbolic link
+pcna_extension/cetacean_survey/regulatory_analysis/references/bowhead_transcriptome_alaska

@@ -1,0 +1,2 @@
+qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+NARightWhale_parent,ref|NC_083716.1|,97.710,786,18,0,1,786,239261337,239260552,0.0,1337,786,100,minus,786,100.000000

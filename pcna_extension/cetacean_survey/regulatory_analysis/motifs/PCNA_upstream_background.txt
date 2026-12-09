@@ -1,0 +1,7 @@
+# 0-order Markov frequencies from file regulatory_analysis/sequences/upstream_1500bp/PCNA_upstream_1500bp_final.fasta
+# seqs: 28    min: 1500    max: 1500    avg: 1500.0    sum: 42000    alph: DNA
+# order 0
+A 3.093e-01
+C 1.907e-01
+G 1.907e-01
+T 3.093e-01

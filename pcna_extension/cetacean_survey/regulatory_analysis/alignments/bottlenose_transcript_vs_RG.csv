@@ -1,0 +1,4 @@
+query,subject,identity_pct,alignment_length,qstart,qend,sstart,send,evalue,bitscore,strand
+rna-XM_033839387.2,bottlenose_candidate1(-),96.455,2172,29,2181,9843,12012,0.0,3567,plus
+rna-XM_033839387.2,bottlenose_candidate2(+),91.484,2184,29,2183,9843,12014,0.0,3084,plus
+rna-XM_033839387.2,bottlenose_candidate2(+),90.820,512,1280,1775,12970,13481,0.0,718,plus

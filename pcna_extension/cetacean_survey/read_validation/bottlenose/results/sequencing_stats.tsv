@@ -1,0 +1,4 @@
+file	format	type	num_seqs	sum_len	min_len	avg_len	max_len	Q1	Q2	Q3	sum_gap	N50	Q20(%)	Q30(%)	GC(%)
+reads/BDolphinPCNAEx1Ex6RetrogenesB.fastq.gz	FASTQ	DNA	876	559233	21	638.4	762	651.0	654.0	656.0	0	654	91.14	83.80	43.05
+reads/BDolphinRetrogene1_gDNA.fastq.gz	FASTQ	DNA	1000	811922	19	811.9	6206	912.0	922.0	926.0	0	923	89.04	81.57	46.17
+reads/BDolphinRetrogene2_gDNA.fastq.gz	FASTQ	DNA	1000	843141	13	843.1	11732	951.0	963.0	967.0	0	964	88.21	80.72	46.04

@@ -1,0 +1,98 @@
+########################################
+# Program: needle
+# Rundate: Mon  7 Dec 2026 11:29:01
+# Commandline: needle
+#    -asequence validation/bowhead_parent/original_CDS.fasta
+#    -bsequence validation/bowhead_parent/annotated_CDS.fasta
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile validation/bowhead_parent/parent_CDS_global_alignment.txt
+# Align_format: srspair
+# Report_file: validation/bowhead_parent/parent_CDS_global_alignment.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Bowhead_parent
+# 2: bmy_16007T0
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 786
+# Identity:     750/786 (95.4%)
+# Similarity:   750/786 (95.4%)
+# Gaps:          36/786 ( 4.6%)
+# Score: 3722.5
+# 
+#
+#=======================================
+
+Bowhead_paren      1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGA     50
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0        1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGA     50
+
+Bowhead_paren     51 GGCGCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0       51 GGCGCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+
+Bowhead_paren    101 GCGTGAACCTGCAGAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      101 GCGTGAACCTGCAGAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+
+Bowhead_paren    151 ACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGACCGCAACTTGGC    200
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      151 ACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGACCGCAACTTGGC    200
+
+Bowhead_paren    201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+
+Bowhead_paren    251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+
+Bowhead_paren    301 CTAGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      301 CTAGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+
+Bowhead_paren    351 GTTAATGGATTTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACA    400
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      351 GTTAATGGATTTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACA    400
+
+Bowhead_paren    401 GCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      401 GCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+
+Bowhead_paren    451 CTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      451 CTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+
+Bowhead_paren    501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+
+Bowhead_paren    551 AAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGAGATGAAT    600
+                     ||||||                                    ||||||||
+bmy_16007T0      551 AAACGA------------------------------------AGATGAAT    564
+
+Bowhead_paren    601 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    650
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      565 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    614
+
+Bowhead_paren    651 AGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTAC    700
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      615 AGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTAC    664
+
+Bowhead_paren    701 CCCTTGTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTAT    750
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+bmy_16007T0      665 CCCTTGTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTAT    714
+
+Bowhead_paren    751 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    786
+                     ||||||||||||||||||||||||||||||||||||
+bmy_16007T0      715 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    750
+
+
+#---------------------------------------
+#---------------------------------------

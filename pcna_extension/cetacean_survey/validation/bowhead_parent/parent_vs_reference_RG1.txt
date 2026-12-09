@@ -1,0 +1,98 @@
+########################################
+# Program: needle
+# Rundate: Mon  7 Dec 2026 11:36:20
+# Commandline: needle
+#    -asequence validation/bowhead_parent/original_CDS.fasta
+#    -bsequence validation/bowhead_parent/reference_RG1.fasta
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile validation/bowhead_parent/parent_vs_reference_RG1.txt
+# Align_format: srspair
+# Report_file: validation/bowhead_parent/parent_vs_reference_RG1.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Bowhead_parent
+# 2: 106020-106805_rc
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 786
+# Identity:     771/786 (98.1%)
+# Similarity:   772/786 (98.2%)
+# Gaps:           0/786 ( 0.0%)
+# Score: 3800.0
+# 
+#
+#=======================================
+
+Bowhead_paren      1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGA     50
+                     |||||||||||||||||||||||||||||||||.||||||||||||||||
+106020-106805      1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCCTGAAGAAGGTGCTTGA     50
+
+Bowhead_paren     51 GGCGCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+                     |||.||||||||||||||||||||||||||||||||||||||||||||||
+106020-106805     51 GGCCCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+
+Bowhead_paren    101 GCGTGAACCTGCAGAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+                     .||||||||||||.||||||||||||||||||||||||||||||||||||
+106020-106805    101 TCGTGAACCTGCACAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+
+Bowhead_paren    151 ACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGACCGCAACTTGGC    200
+                     |||||||||||||||||||||..|||||||||||||||||||||||||||
+106020-106805    151 ACCCTGCGCTCCGAGGGCTTCAGCACGTACCGCTGCGACCGCAACTTGGC    200
+
+Bowhead_paren    201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+106020-106805    201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+
+Bowhead_paren    251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+106020-106805    251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+
+Bowhead_paren    301 CTAGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+                     ||||||.|||||||||||||||||||||||||||||||||||||||||||
+106020-106805    301 CTAGTACTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+
+Bowhead_paren    351 GTTAATGGATTTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACA    400
+                     ||||||||||||||||||||||||.|||||||||||||||||||||||.|
+106020-106805    351 GTTAATGGATTTAGATGTTGAACAGCTTGGAATTCCAGAACAAGAGTATA    400
+
+Bowhead_paren    401 GCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+                     |||||||||||||.||||||||||||||||||||||||||||||||||||
+106020-106805    401 GCTGTGTAGTAAAAATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+
+Bowhead_paren    451 CTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+                     ||||||||||||||||||||:|||||||||||||||||||||||||||||
+106020-106805    451 CTCAGTCATATTGGAGATGCWGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+
+Bowhead_paren    501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+106020-106805    501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+
+Bowhead_paren    551 AAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGAGATGAAT    600
+                     ||||||||||||||||||||||||.|||.|||||||||||||||||||||
+106020-106805    551 AAACGAGTAATGTTGATAAAGAAGTGGAAGCTGTTACCATAGAGATGAAT    600
+
+Bowhead_paren    601 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    650
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+106020-106805    601 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    650
+
+Bowhead_paren    651 AGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTAC    700
+                     ||||||||||||||||||.|||||||||||||||||||||||||||||||
+106020-106805    651 AGCCACTCCACTCTCTCCCACAGTAACACTCAGTATGTCTGCAGATGTAC    700
+
+Bowhead_paren    701 CCCTTGTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTAT    750
+                     ||||||||||||||||||||||||||||||.|||||||||||||||||||
+106020-106805    701 CCCTTGTCGTAGAGTATAAAATTGCTGATACGGGACATTTAAAGTACTAT    750
+
+Bowhead_paren    751 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    786
+                     ||||||||||||||||||||||||||||||||||||
+106020-106805    751 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    786
+
+
+#---------------------------------------
+#---------------------------------------

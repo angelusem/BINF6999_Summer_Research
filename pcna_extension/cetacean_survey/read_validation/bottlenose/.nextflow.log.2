@@ -1,0 +1,75 @@
+Dec-07 17:06:00.540 [main] DEBUG nextflow.cli.Launcher - $> nextflow run epi2me-labs/wf-amplicon -profile docker --fastq candidate_consensus/fastq/ --out_dir candidate_consensus/consensus/ --min_n_reads 10 --minimum_mean_depth 10 --threads 4
+Dec-07 17:06:00.802 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.6
+Dec-07 17:06:00.957 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/angelusm/.nextflow/plugins; core-plugins: nf-amazon@3.9.2,nf-azure@1.22.6,nf-cloudcache@0.6.0,nf-codecommit@0.5.3,nf-console@1.3.0,nf-google@1.27.3,nf-k8s@1.5.4,nf-seqera@0.21.1,nf-tower@1.28.2,nf-wave@1.21.0
+Dec-07 17:06:01.059 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-07 17:06:01.063 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-07 17:06:01.072 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Dec-07 17:06:01.136 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Dec-07 17:06:01.733 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Dec-07 17:06:01.752 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-07 17:06:01.800 [main] DEBUG nextflow.scm.ProviderConfig - Using SCM config path: /home/angelusm/.nextflow/scm
+Dec-07 17:06:01.856 [main] DEBUG nextflow.scm.AssetManager - Selecting multi-revision strategy
+Dec-07 17:06:01.997 [main] DEBUG nextflow.scm.RepositoryFactory - Found Git repository result: [RepositoryFactory]
+Dec-07 17:06:02.031 [main] INFO  nextflow.cli.CmdRun - Pulling epi2me-labs/wf-amplicon ...
+Dec-07 17:06:02.036 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/epi2me-labs/wf-amplicon/contents/nextflow.config
+Dec-07 17:06:03.070 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-07 17:06:04.284 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/epi2me-labs/wf-amplicon/contents/main.nf
+Dec-07 17:06:04.485 [main] DEBUG nextflow.scm.RepositoryProvider - Request [credentials -:-] -> https://api.github.com/repos/epi2me-labs/wf-amplicon
+Dec-07 17:06:04.744 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Pulling bare repo for epi2me-labs/wf-amplicon -- Using remote clone url: https://github.com/epi2me-labs/wf-amplicon.git
+Dec-07 17:06:09.703 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetching (updating) bare repo for epi2me-labs/wf-amplicon [revision: master]
+Dec-07 17:06:09.903 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Pulling epi2me-labs/wf-amplicon -- Using remote clone url: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/bare
+Dec-07 17:06:10.075 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/heads/master <- refs/heads/master => NEW (old=0000000000000000000000000000000000000000, new=bee2c9998e8a02cd276d54eb647a183809f065bc)
+Dec-07 17:06:10.075 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.1.0 <- refs/tags/v0.1.0 => NEW (old=0000000000000000000000000000000000000000, new=ec11d52c7f4e64300d9e47717ce252c338193654)
+Dec-07 17:06:10.076 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.1.1 <- refs/tags/v0.1.1 => NEW (old=0000000000000000000000000000000000000000, new=07e3260749e4fc192d5f171a47ed8064f917d73c)
+Dec-07 17:06:10.076 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.1.2 <- refs/tags/v0.1.2 => NEW (old=0000000000000000000000000000000000000000, new=24e876662e13b152530369f324677e68e5d891a2)
+Dec-07 17:06:10.076 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.1.3 <- refs/tags/v0.1.3 => NEW (old=0000000000000000000000000000000000000000, new=d33570f5528a4b812d750f2c6487394ef375b448)
+Dec-07 17:06:10.077 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.2.0 <- refs/tags/v0.2.0 => NEW (old=0000000000000000000000000000000000000000, new=2a8a134149321fcd9c445312b9eca20028ecf647)
+Dec-07 17:06:10.077 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.2.1 <- refs/tags/v0.2.1 => NEW (old=0000000000000000000000000000000000000000, new=1dc41da752e6abf5140c81124a26ae0c6bdc1839)
+Dec-07 17:06:10.077 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.2.2 <- refs/tags/v0.2.2 => NEW (old=0000000000000000000000000000000000000000, new=d663edb28af3e05f04ea65206226e4a9de591554)
+Dec-07 17:06:10.077 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.2.3 <- refs/tags/v0.2.3 => NEW (old=0000000000000000000000000000000000000000, new=e87b9b0a0dec8f570cf6a3d7945a854868611d67)
+Dec-07 17:06:10.077 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.0 <- refs/tags/v0.3.0 => NEW (old=0000000000000000000000000000000000000000, new=15073d42c2f74ce2087dd4082312165248819253)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.1 <- refs/tags/v0.3.1 => NEW (old=0000000000000000000000000000000000000000, new=ae42afa4d2042a001cb69b185206fc6c0dfb1ebb)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.2 <- refs/tags/v0.3.2 => NEW (old=0000000000000000000000000000000000000000, new=dd5e0466e0e0913c80ed24e7c8ec5dcd4ac1c4ce)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.3 <- refs/tags/v0.3.3 => NEW (old=0000000000000000000000000000000000000000, new=a6378dc2e6d417fadd6fba751c89919367f2d7b2)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.4 <- refs/tags/v0.3.4 => NEW (old=0000000000000000000000000000000000000000, new=eebc4db6a1ce5128b55ca38878840b2d1e5aa8fc)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.3.5 <- refs/tags/v0.3.5 => NEW (old=0000000000000000000000000000000000000000, new=b116259beb2e6cc93e200af8c0c2360e95434b3e)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.4.0 <- refs/tags/v0.4.0 => NEW (old=0000000000000000000000000000000000000000, new=c6a20e4e38849a252ca6367c0901a16948df06c0)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.4.1 <- refs/tags/v0.4.1 => NEW (old=0000000000000000000000000000000000000000, new=969a192b53085a1d910b319075ac42668c7f8e32)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.5.0 <- refs/tags/v0.5.0 => NEW (old=0000000000000000000000000000000000000000, new=6928399eaa4caa2013e5ec7876c8a0fd7febf4e8)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.6.0 <- refs/tags/v0.6.0 => NEW (old=0000000000000000000000000000000000000000, new=95589b0967c5dda706766f42c65ff36f117444ae)
+Dec-07 17:06:10.078 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.6.1 <- refs/tags/v0.6.1 => NEW (old=0000000000000000000000000000000000000000, new=2ae4cb2b50c3e7c2a187c77ac6a1cc887ba0927a)
+Dec-07 17:06:10.079 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v0.6.2 <- refs/tags/v0.6.2 => NEW (old=0000000000000000000000000000000000000000, new=33b1507f15ed41db070c78bfe7136b38d5f175ba)
+Dec-07 17:06:10.079 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.0.0 <- refs/tags/v1.0.0 => NEW (old=0000000000000000000000000000000000000000, new=ed5dacb06f92b236534df5e8eb584e20534378ce)
+Dec-07 17:06:10.079 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.0.1 <- refs/tags/v1.0.1 => NEW (old=0000000000000000000000000000000000000000, new=8e7ed4de5f5de8c5dd90c8235a096319d071bfa0)
+Dec-07 17:06:10.079 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.0.2 <- refs/tags/v1.0.2 => NEW (old=0000000000000000000000000000000000000000, new=504a420c56bc4439bd0061a88cbb894128d63038)
+Dec-07 17:06:10.080 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.0.3 <- refs/tags/v1.0.3 => NEW (old=0000000000000000000000000000000000000000, new=38f8f833ee5e4ea8dd6a432b50d7da6c60190433)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.0.4 <- refs/tags/v1.0.4 => NEW (old=0000000000000000000000000000000000000000, new=b541b19de8f663a4f5451b36ff1539e3c0ece013)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.1.0 <- refs/tags/v1.1.0 => NEW (old=0000000000000000000000000000000000000000, new=771cb65eeb93c645c5840043cf94aeb0cce0f90c)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.1.1 <- refs/tags/v1.1.1 => NEW (old=0000000000000000000000000000000000000000, new=e207a0c2c0420c7acb06987b906610b301a843a3)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.1.2 <- refs/tags/v1.1.2 => NEW (old=0000000000000000000000000000000000000000, new=fb88c7a1d3db850226886245adabedfdc0b8a9a1)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.1.3 <- refs/tags/v1.1.3 => NEW (old=0000000000000000000000000000000000000000, new=25414382f87d9ba9e08065366ff7bc90683dca8b)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.1.4 <- refs/tags/v1.1.4 => NEW (old=0000000000000000000000000000000000000000, new=d82d492fdc862c1561ac41b5a7d38ee461803f71)
+Dec-07 17:06:10.081 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.2.0 <- refs/tags/v1.2.0 => NEW (old=0000000000000000000000000000000000000000, new=5d0b54ceb6e992941dd63a883bcb94d2d9658342)
+Dec-07 17:06:10.082 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.2.1 <- refs/tags/v1.2.1 => NEW (old=0000000000000000000000000000000000000000, new=9f21fe4985536836e0a7a73ebf608ac5d38ed2e1)
+Dec-07 17:06:10.082 [main] DEBUG n.s.MultiRevisionRepositoryStrategy - Fetch update on shared clone: epi2me-labs/wf-amplicon [revision: master]: refs/tags/v1.2.2 <- refs/tags/v1.2.2 => NEW (old=0000000000000000000000000000000000000000, new=bee2c9998e8a02cd276d54eb647a183809f065bc)
+Dec-07 17:06:10.298 [main] INFO  nextflow.cli.CmdRun -  downloaded from https://github.com/epi2me-labs/wf-amplicon.git
+Dec-07 17:06:10.401 [main] DEBUG nextflow.config.ConfigBuilder - Found config base: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/clones/bee2c9998e8a02cd276d54eb647a183809f065bc/nextflow.config
+Dec-07 17:06:10.411 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/angelusm/.nextflow/assets/.repos/epi2me-labs/wf-amplicon/clones/bee2c9998e8a02cd276d54eb647a183809f065bc/nextflow.config
+Dec-07 17:06:10.417 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Dec-07 17:06:10.446 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `docker`
+Dec-07 17:06:10.602 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [standard, singularity, conda, awsbatch, local]
+Dec-07 17:06:10.666 [main] DEBUG nextflow.cli.Launcher - Operation aborted
+nextflow.exception.AbortOperationException: Unknown configuration profile: 'docker'
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.config.ConfigBuilder.checkValidProfile(ConfigBuilder.groovy:535)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.config.ConfigBuilder.buildConfig0(ConfigBuilder.groovy:409)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.config.ConfigBuilder.buildGivenFiles(ConfigBuilder.groovy:336)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.config.ConfigBuilder.buildConfigObject(ConfigBuilder.groovy:808)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.config.ConfigBuilder.build(ConfigBuilder.groovy:821)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:368)
+	at nextflow.cli.Launcher.run(Launcher.groovy:526)
+	at nextflow.cli.Launcher.main(Launcher.groovy:686)

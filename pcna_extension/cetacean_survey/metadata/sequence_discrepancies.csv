@@ -1,0 +1,9 @@
+species,candidate,original_retrocopy,original_length,extracted_length,alignment_length,matches,mismatches,insertions,deletions,identity_pct
+blue,blue_candidate1(-),BlueWhale_RG1,786,786,786,777,9,0,0,98.854962
+beluga,beluga_candidate1(-),BelugaWhale_RG2,785,785,785,783,2,0,0,99.745223
+beluga,beluga_candidate1(-),BelugaWhale_RG1,786,785,786,751,34,0,1,95.547074
+narwhal,narwhal_candidate1(-),Narwhal_RG2,785,783,785,783,0,0,2,99.745223
+narwhal,narwhal_candidate1(-),Narwhal_RG1,786,783,786,744,39,0,3,94.656489
+narwhal,narwhal_candidate2(+),Narwhal_RG2,785,786,786,747,38,1,0,95.038168
+narwhal,narwhal_candidate2(+),Narwhal_RG1,786,786,786,783,3,0,0,99.618321
+pygmyspermW,pygmyspermW_candidate1(-),PygmySpermWhale_RG1,783,786,786,783,0,3,0,99.618321

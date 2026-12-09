@@ -1,0 +1,9 @@
+qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+Bowhead_parent,scaffold_3416,98.092,786,15,0,1,786,106805,106020,0.0,1352,786,100,minus,786,100.000000
+Bowhead_parent,scaffold_1237,100.000,221,0,0,1,221,106485,106705,7.60e-109,399,786,28,plus,221,28.117048
+Bowhead_parent,scaffold_1237,100.000,197,0,0,388,584,109013,109209,8.12e-96,356,786,25,plus,197,25.063613
+Bowhead_parent,scaffold_1237,95.238,147,4,2,583,728,110553,110697,2.84e-57,228,786,19,plus,145,18.575064
+Bowhead_parent,scaffold_1237,100.000,100,0,0,220,319,107568,107667,3.70e-43,181,786,13,plus,100,12.722646
+Bowhead_parent,scaffold_1237,100.000,81,0,0,706,786,110763,110843,7.63e-33,147,786,10,plus,81,10.305344
+Bowhead_parent,scaffold_1237,100.000,69,0,0,320,388,107830,107898,2.49e-26,125,786,9,plus,69,8.778626
+Bowhead_parent,scaffold_630,80.870,115,20,2,100,214,853354,853466,2.84e-19,102,786,15,plus,113,14.631043

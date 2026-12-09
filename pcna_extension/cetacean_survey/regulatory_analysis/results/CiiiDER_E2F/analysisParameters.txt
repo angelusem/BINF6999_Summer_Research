@@ -1,0 +1,8 @@
+GENELISTFILENAME=/mnt/c/Users/angel/Downloads/Research project summer/TF_analyses/PCNA_upstream_1500bp_final.fasta
+MATRIXFILE=/mnt/c/Users/angel/Downloads/Research project summer/TF_analyses/20261013200623_JASPAR2026_combined_matrices_629303.ml
+DEFICIT=0.15
+GENELISTFILENAME=/mnt/c/Users/angel/Downloads/Research project summer/TF_analyses/PCNA_upstream_1500bp_final.fasta
+
+MATRIXFILE=/mnt/c/Users/angel/Downloads/Research project summer/TF_analyses/20261013200623_JASPAR2026_combined_matrices_629303.ml
+DEFICIT=0.15
+PROCESSORS=5

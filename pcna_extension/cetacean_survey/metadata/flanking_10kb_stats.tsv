@@ -1,0 +1,13 @@
+file	format	type	num_seqs	sum_len	min_len	avg_len	max_len
+flanking/10kb/NArwhale_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/beluga_context.fasta	FASTA	DNA	2	41571	20785	20785.5	20786
+flanking/10kb/blue_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/bottlenose_context.fasta	FASTA	DNA	2	41563	20778	20781.5	20785
+flanking/10kb/bowhead_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/grey_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/humpback_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/minke_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/narwhal_context.fasta	FASTA	DNA	2	41569	20783	20784.5	20786
+flanking/10kb/orca_context.fasta	FASTA	DNA	2	41579	20785	20789.5	20794
+flanking/10kb/pygmyspermW_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786
+flanking/10kb/spermW_context.fasta	FASTA	DNA	1	20786	20786	20786.0	20786

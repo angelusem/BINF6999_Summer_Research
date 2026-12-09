@@ -1,0 +1,152 @@
+Command line: [exonerate --model coding2genome --query validation/bowhead_parent/original_CDS.fasta --target validation/bowhead_parent/parent_genomic_context.fasta --bestn 1 --showalignment yes --showvulgar yes --showtargetgff yes]
+Hostname: [bean]
+
+C4 Alignment:
+------------
+         Query: Bowhead_parent
+        Target: scaffold_1237:104274-114045
+         Model: coding2genome
+     Raw score: 1344
+   Query range: 2 -> 785
+  Target range: 2213 -> 6569
+
+    3 : GTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAGGACC :   63
+        ValArgGlyAlaProGlyProGlyLeuHisLeuGluGluGlyAla***GlyAla***GlyPr
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        ValArgGlyAlaProGlyProGlyLeuHisLeuGluGluGlyAla***GlyAla***GlyPr
+ 2214 : GTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGAGGCGCTTAAGGACC : 2274
+
+   64 : TCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATGGACTCG :  126
+        oHisGlnArgGlyLeuLeuGlyHisGlnLeuGluArgArgGluProAlaGluHisGlyLeuV
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        oHisGlnArgGlyLeuLeuGlyHisGlnLeuGluArgArgGluProAlaGluHisGlyLeuV
+ 2275 : TCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCGGCGTGAACCTGCAGAGCATGGACTCG : 2337
+
+  127 : TCCCATGTCTCCTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGA :  186
+        alProCysLeuLeuGlyAlaAlaHisProAlaLeuArgGlyLeuArgHisValProLeuArg
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        alProCysLeuLeuGlyAlaAlaHisProAlaLeuArgGlyLeuArgHisValProLeuArg
+ 2338 : TCCCATGTCTCCTTGGTGCAGCTCACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGA : 2397
+
+  187 : CCGCAACTTGGCCATGGGCGTGAACCTCACCAG  >>>> Target Intron 1 >>>>   :  222
+        ProGlnLeuGlyHisGlyArgGluProHisGln                             
+        |||||||||||||||||||||||||||||||||            864 bp           
+        ProGlnLeuGlyHisGlyArgGluProHisGln++                         ++
+ 2398 : CCGCAACTTGGCCATGGGCGTGAACCTCACCAGgt.........................ag : 3295
+
+  223 : CATGTCCAAAATACTGAAATGTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAAGATA :  282
+        HisValGlnAsnThrGluMetCysTrpGln***ArgHisHisTyrThrLysGly***Arg**
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        HisValGlnAsnThrGluMetCysTrpGln***ArgHisHisTyrThrLysGly***Arg**
+ 3296 : CATGTCCAAAATACTGAAATGTGCTGGCAATGAAGACATCATTACACTAAGGGCTGAAGATA : 3357
+
+  283 : ACGCGGACACCTTGGCACTAGTATTTGAAGCTCC{AA}  >>>> Target Intron 2 > :  320
+        *ArgGlyHisLeuGlyThrSerIle***SerSer{Ly}                        
+        ||||||||||||||||||||||||||||||||||{||}            162 bp      
+        *ArgGlyHisLeuGlyThrSerIle***SerSer{Ly}++                      
+ 3358 : ACGCGGACACCTTGGCACTAGTATTTGAAGCTCC{AA}gt...................... : 3397
+
+  321 : >>>  {A}TCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGATTTAGATGTTGAACA :  372
+             {s}SerArgLysGlyPheArgLeu***AsnGluValAsnGlyPheArgCys***Thr
+             {|}||||||||||||||||||||||||||||||||||||||||||||||||||||||
+           ++{s}SerArgLysGlyPheArgLeu***AsnGluValAsnGlyPheArgCys***Thr
+ 3398 : ...ag{A}TCAAGAAAAGGTTTCAGACTATGAAATGAAGTTAATGGATTTAGATGTTGAACA : 3609
+
+  373 : ACTTGGAATTCC{A}  >>>> Target Intron 3 >>>>  {GA}ACAAGAGTACAGCT :  402
+        ThrTrpAsnSer{A}                             {rg}ThrArgValGlnLe
+        ||||||||||||{|}           1115 bp           {||}||||||||||||||
+        ThrTrpAsnSer{A}++                         ++{rg}ThrArgValGlnLe
+ 3610 : ACTTGGAATTCC{A}gt.........................ag{GA}ACAAGAGTACAGCT : 4754
+
+  403 : GTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGATCTCAGTCATATTGGA :  465
+        uCysSerLysAspAlaPheTrp***IleCysThrTyrMetProArgSerGlnSerTyrTrpA
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        uCysSerLysAspAlaPheTrp***IleCysThrTyrMetProArgSerGlnSerTyrTrpA
+ 4755 : GTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGATCTCAGTCATATTGGA : 4817
+
+  466 : GATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGG :  525
+        rgCysCysCysAsnPheLeuCysLysArgTrpSerGluIlePheCysLysTrpArgThrTrp
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        rgCysCysCysAsnPheLeuCysLysArgTrpSerGluIlePheCysLysTrpArgThrTrp
+ 4818 : GATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGTGAAATTTTCTGCAAGTGGAGAACTTGG : 4877
+
+  526 : AAATGGAAATATTAAGTTGTCACAAACGAGTAATGTTGATAAAGAAGAGGAGGC{T}  >>> :  583
+        LysTrpLysTyr***ValValThrAsnGlu***Cys******ArgArgGlyGly{C}     
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||{|}     
+        LysTrpLysTyr***ValValThrAsnGlu***Cys******ArgArgGlyGly{C}++   
+ 4878 : AAATGGAAATATTAAGTTGTCACAAACGAGTAATGTTGATAAAGAAGAGGAGGC{T}gt... : 4937
+
+  584 : > Target Intron 4 >>>>  {GT}TACCATAGAGATGAATGAACCAGTTCAGCTAACT :  618
+                                {ys}TyrHisArgAspGlu***ThrSerSerAlaAsnP
+              1345 bp           {||}||||||||||||||||||||||||||||||||||
+                              ++{ys}TyrHisArgAspGlu***ThrSerSerAlaAsnP
+ 4938 : ......................ag{GT}TACCATAGAGATGAATGAACCAGTTCAGCTAACT : 6315
+
+  619 : TTTGCACTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCACTCTCTCCTACAGTAACACT :  678
+        heCysThrGluValProGluLeuLeuTyrLysSerHisSerThrLeuSerTyrSerAsnThr
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        heCysThrGluValProGluLeuLeuTyrLysSerHisSerThrLeuSerTyrSerAsnThr
+ 6316 : TTTGCACTGAGGTACCTGAACTTCTTTACAAAAGCCACTCCACTCTCTCCTACAGTAACACT : 6375
+
+  679 : CAGTATGTCTGCAGATGTACCCCT{TG}  >>>> Target Intron 5 >>>>  {T}CG :  708
+        GlnTyrValCysArgCysThrPro{Cy}                             {s}Ar
+        ||||||||||||||||||||||||{||}            87 bp            {|}||
+        GlnTyrValCysArgCysThrPro{Cy}++                         ++{s}Ar
+ 6376 : CAGTATGTCTGCAGATGTACCCCT{TG}gt.........................ag{T}CG : 6492
+
+  709 : TAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATCGAGGAT :  771
+        gArgVal***AsnCys***TyrGlyThrPheLysValLeuPheGlySerGlnAspArgGly*
+        ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+        gArgVal***AsnCys***TyrGlyThrPheLysValLeuPheGlySerGlnAspArgGly*
+ 6493 : TAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTATTTGGCTCCCAAGATCGAGGAT : 6555
+
+  772 : GAAGAAGGATCTTA :  785
+        **ArgArgIleLeu
+        ||||||||||||||
+        **ArgArgIleLeu
+ 6556 : GAAGAAGGATCTTA : 6569
+
+vulgar: Bowhead_parent 2 785 + scaffold_1237:104274-114045 2213 6569 + 1344 C 219 219 5 0 2 I 0 860 3 0 2 C 96 96 S 2 2 5 0 2 I 0 158 3 0 2 S 1 1 C 66 66 S 1 1 5 0 2 I 0 1111 3 0 2 S 2 2 C 192 192 S 1 1 5 0 2 I 0 1341 3 0 2 S 2 2 C 120 120 S 2 2 5 0 2 I 0 83 3 0 2 S 1 1 C 78 78
+# --- START OF GFF DUMP ---
+#
+#
+##gff-version 2
+##source-version exonerate:coding2genome 2.4.0
+##date 2026-12-07
+##type DNA
+#
+#
+# seqname source feature start end score strand frame attributes
+#
+scaffold_1237:104274-114045	exonerate:coding2genome	gene	2214	6569	1344	+	.	gene_id 0 ; sequence Bowhead_parent ; gene_orientation + ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	2214	2432	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	2214	2432	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	splice5	2433	2434	.	+	.	intron_id 1 ; splice_site "GT"
+scaffold_1237:104274-114045	exonerate:coding2genome	intron	2433	3296	.	+	.	intron_id 1
+scaffold_1237:104274-114045	exonerate:coding2genome	splice3	3295	3296	.	+	.	intron_id 0 ; splice_site "AG"
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	3297	3394	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	3297	3394	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	splice5	3395	3396	.	+	.	intron_id 2 ; splice_site "GT"
+scaffold_1237:104274-114045	exonerate:coding2genome	intron	3395	3556	.	+	.	intron_id 2
+scaffold_1237:104274-114045	exonerate:coding2genome	splice3	3555	3556	.	+	.	intron_id 1 ; splice_site "AG"
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	3557	3624	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	3557	3624	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	splice5	3625	3626	.	+	.	intron_id 3 ; splice_site "GT"
+scaffold_1237:104274-114045	exonerate:coding2genome	intron	3625	4739	.	+	.	intron_id 3
+scaffold_1237:104274-114045	exonerate:coding2genome	splice3	4738	4739	.	+	.	intron_id 2 ; splice_site "AG"
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	4740	4934	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	4740	4934	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	splice5	4935	4936	.	+	.	intron_id 4 ; splice_site "GT"
+scaffold_1237:104274-114045	exonerate:coding2genome	intron	4935	6279	.	+	.	intron_id 4
+scaffold_1237:104274-114045	exonerate:coding2genome	splice3	6278	6279	.	+	.	intron_id 3 ; splice_site "AG"
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	6280	6403	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	6280	6403	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	splice5	6404	6405	.	+	.	intron_id 5 ; splice_site "GT"
+scaffold_1237:104274-114045	exonerate:coding2genome	intron	6404	6490	.	+	.	intron_id 5
+scaffold_1237:104274-114045	exonerate:coding2genome	splice3	6489	6490	.	+	.	intron_id 4 ; splice_site "AG"
+scaffold_1237:104274-114045	exonerate:coding2genome	cds	6491	6569	.	+	.	
+scaffold_1237:104274-114045	exonerate:coding2genome	exon	6491	6569	.	+	.	insertions 0 ; deletions 0 ; identity 100.00 ; similarity 100.00
+scaffold_1237:104274-114045	exonerate:coding2genome	similarity	2214	6569	1344	+	.	alignment_id 0 ; Query Bowhead_parent ; Align 2214 3 219 ; Align 3297 222 96 ; Align 3558 321 66 ; Align 4742 390 192 ; Align 6282 585 120 ; Align 6492 708 78
+# --- END OF GFF DUMP ---
+#
+-- completed exonerate analysis

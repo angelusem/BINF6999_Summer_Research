@@ -1,0 +1,7 @@
+# 0-order Markov frequencies from file regulatory_analysis/sequences/bottlenose_regulatory_pilot_renamed.fasta
+# seqs: 3    min: 2000    max: 2000    avg: 2000.0    sum: 6000    alph: DNA
+# order 0
+A 3.113e-01
+C 1.887e-01
+G 1.887e-01
+T 3.113e-01

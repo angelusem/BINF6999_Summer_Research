@@ -1,0 +1,2 @@
+qseqid,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue,bitscore,qlen,qcovhsp,sstrand,genomic_span_bp,exact_query_coverage_pct
+SpermWhale_parent,ref|NC_041215.1|,97.201,786,22,0,1,786,137471759,137470974,0.0,1319,786,100,minus,786,100.000000

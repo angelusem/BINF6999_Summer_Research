@@ -1,0 +1,98 @@
+########################################
+# Program: needle
+# Rundate: Mon  7 Dec 2026 11:36:00
+# Commandline: needle
+#    -asequence validation/bowhead_parent/original_CDS.fasta
+#    -bsequence validation/bowhead_parent/original_RG1.fasta
+#    -gapopen 10
+#    -gapextend 0.5
+#    -outfile validation/bowhead_parent/parent_vs_RG1.txt
+# Align_format: srspair
+# Report_file: validation/bowhead_parent/parent_vs_RG1.txt
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: Bowhead_parent
+# 2: Bowhead_RG1
+# Matrix: EDNAFULL
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 786
+# Identity:     771/786 (98.1%)
+# Similarity:   772/786 (98.2%)
+# Gaps:           0/786 ( 0.0%)
+# Score: 3800.0
+# 
+#
+#=======================================
+
+Bowhead_paren      1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCTTGAAGAAGGTGCTTGA     50
+                     |||||||||||||||||||||||||||||||||.||||||||||||||||
+Bowhead_RG1        1 ATGTTCGAGGCGCGCCTGGTCCAGGGCTCCATCCTGAAGAAGGTGCTTGA     50
+
+Bowhead_paren     51 GGCGCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+                     |||.||||||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1       51 GGCCCTTAAGGACCTCATCAACGAGGCCTGCTGGGACATCAGCTCGAGCG    100
+
+Bowhead_paren    101 GCGTGAACCTGCAGAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+                     .||||||||||||.||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      101 TCGTGAACCTGCACAGCATGGACTCGTCCCATGTCTCCTTGGTGCAGCTC    150
+
+Bowhead_paren    151 ACCCTGCGCTCCGAGGGCTTCGACACGTACCGCTGCGACCGCAACTTGGC    200
+                     |||||||||||||||||||||..|||||||||||||||||||||||||||
+Bowhead_RG1      151 ACCCTGCGCTCCGAGGGCTTCAGCACGTACCGCTGCGACCGCAACTTGGC    200
+
+Bowhead_paren    201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      201 CATGGGCGTGAACCTCACCAGCATGTCCAAAATACTGAAATGTGCTGGCA    250
+
+Bowhead_paren    251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      251 ATGAAGACATCATTACACTAAGGGCTGAAGATAACGCGGACACCTTGGCA    300
+
+Bowhead_paren    301 CTAGTATTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+                     ||||||.|||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      301 CTAGTACTTGAAGCTCCAAATCAAGAAAAGGTTTCAGACTATGAAATGAA    350
+
+Bowhead_paren    351 GTTAATGGATTTAGATGTTGAACAACTTGGAATTCCAGAACAAGAGTACA    400
+                     ||||||||||||||||||||||||.|||||||||||||||||||||||.|
+Bowhead_RG1      351 GTTAATGGATTTAGATGTTGAACAGCTTGGAATTCCAGAACAAGAGTATA    400
+
+Bowhead_paren    401 GCTGTGTAGTAAAGATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+                     |||||||||||||.||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      401 GCTGTGTAGTAAAAATGCCTTCTGGTGAATTTGCACGTATATGCCGAGAT    450
+
+Bowhead_paren    451 CTCAGTCATATTGGAGATGCTGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+                     ||||||||||||||||||||:|||||||||||||||||||||||||||||
+Bowhead_RG1      451 CTCAGTCATATTGGAGATGCWGTTGTAATTTCCTGTGCAAAAGATGGAGT    500
+
+Bowhead_paren    501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      501 GAAATTTTCTGCAAGTGGAGAACTTGGAAATGGAAATATTAAGTTGTCAC    550
+
+Bowhead_paren    551 AAACGAGTAATGTTGATAAAGAAGAGGAGGCTGTTACCATAGAGATGAAT    600
+                     ||||||||||||||||||||||||.|||.|||||||||||||||||||||
+Bowhead_RG1      551 AAACGAGTAATGTTGATAAAGAAGTGGAAGCTGTTACCATAGAGATGAAT    600
+
+Bowhead_paren    601 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    650
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      601 GAACCAGTTCAGCTAACTTTTGCACTGAGGTACCTGAACTTCTTTACAAA    650
+
+Bowhead_paren    651 AGCCACTCCACTCTCTCCTACAGTAACACTCAGTATGTCTGCAGATGTAC    700
+                     ||||||||||||||||||.|||||||||||||||||||||||||||||||
+Bowhead_RG1      651 AGCCACTCCACTCTCTCCCACAGTAACACTCAGTATGTCTGCAGATGTAC    700
+
+Bowhead_paren    701 CCCTTGTCGTAGAGTATAAAATTGCTGATATGGGACATTTAAAGTACTAT    750
+                     ||||||||||||||||||||||||||||||.|||||||||||||||||||
+Bowhead_RG1      701 CCCTTGTCGTAGAGTATAAAATTGCTGATACGGGACATTTAAAGTACTAT    750
+
+Bowhead_paren    751 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    786
+                     ||||||||||||||||||||||||||||||||||||
+Bowhead_RG1      751 TTGGCTCCCAAGATCGAGGATGAAGAAGGATCTTAG    786
+
+
+#---------------------------------------
+#---------------------------------------

@@ -1,0 +1,27 @@
+Probable parental PCNA:
+Gene ID: bmy_16007
+Transcript ID: bmy_16007T0
+Scaffold: scaffold_1237
+Coordinates: 106274-112045
+Strand: plus
+Exons: 6
+Introns: 5
+Annotated CDS length: 750 bp
+
+RG1:
+Gene ID: bmy_21945
+Transcript ID: bmy_21945T0
+Scaffold: scaffold_3416
+Coordinates: 106020-106805
+Strand: minus
+Exons: 1
+Introns: 0
+Annotated CDS length: 786 bp
+
+The Bowhead Whale Genome Resource identifies bmy_21945
+as homologous to PCNA in bottlenose dolphin and cow.
+Genomic structure and BLAST evidence instead support its
+classification as a PCNA retrocopy.
+
+The annotated parental CDS is 36 bp shorter than the
+786 bp parental query. This discrepancy remains unresolved.
